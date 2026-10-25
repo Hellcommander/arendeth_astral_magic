@@ -82,25 +82,25 @@
 			{
 				"effect": "trigger_ability_on_cast",
 				"value": "arendeth_astral_magic_frost_charge",
-				"secondary_value": "arendeth_astral_magic_shatterfrost_surge_trigger",
+				"secondary_value": "arendeth_astral_magic_Shatterfrost_Surge",
 				"third_value": 1.0
 			},
 			{
 				"effect": "trigger_ability_on_cast",
 				"value": "arendeth_astral_magic_Astral_Frostline",
-				"secondary_value": "arendeth_astral_magic_shatterfrost_surge_trigger",
+				"secondary_value": "arendeth_astral_magic_Shatterfrost_Surge",
 				"third_value": 0.5
 			},
 			{
 				"effect": "trigger_ability_on_cast",
 				"value": "arendeth_astral_magic_riftchain",
-				"secondary_value": "arendeth_astral_magic_shatterfrost_surge_trigger",
+				"secondary_value": "arendeth_astral_magic_Shatterfrost_Surge",
 				"third_value": 1.0
 			},
 			{
 				"effect": "trigger_ability_on_cast",
 				"value": "arendeth_astral_magic_Astral_Collapse",
-				"secondary_value": "arendeth_astral_magic_shatterfrost_surge_trigger",
+				"secondary_value": "arendeth_astral_magic_Shatterfrost_Surge",
 				"third_value": 1.0
 			}
 		],
