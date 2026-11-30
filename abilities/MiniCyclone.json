@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 5
 	},
-	"description": "Deal ::damage ::damage_type damage to target and everyone adjacent to the target.",
+	"description": "Deal ::damage damage to target and everyone adjacent to the target.",
 	"duration": 0.0,
 	"effects": {
 		"damage": [
@@ -15,7 +15,7 @@
 		]
 	},
 	"id": "arendeth_astral_magic_MiniCyclone",
-	"image": 19,
+	"image": 29,
 	"name": "MiniCyclone",
 	"range": 7,
 	"skill": "",

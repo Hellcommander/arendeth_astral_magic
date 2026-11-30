@@ -17,7 +17,7 @@
 		"damage_weapon": 0.5
 	},
 	"id": "arendeth_astral_magic_Earth_Pebble_Toss",
-	"image": 4,
+	"image": 30,
 	"name": "Pebble Toss",
 	"range": 5,
 	"skill": "",

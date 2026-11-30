@@ -29,7 +29,7 @@
 				"name": "passive_skills",
 				"tiles": [
 					8,
-					3
+					4
 				],
 				"file": "assets/passive_skills.png"
 			},
@@ -45,7 +45,7 @@
 				"name": "glyph32",
 				"tiles": [
 					16,
-					2
+					4
 				],
 				"file": "assets/glyphs.png"
 			},
@@ -56,6 +56,140 @@
 					1
 				],
 				"file": "assets/items.png"
+			}
+		]
+	},
+	"sounds": {
+		"combat": [
+			{
+				"id": "arendeth_astral_magic_storm_burst_charge",
+				"name": "Storm Burst Charge",
+				"file": "assets/sfx/storm_burst_charge.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_storm_cyclone_burst",
+				"name": "Storm Cyclone Burst",
+				"file": "assets/sfx/storm_cyclone_burst.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_shatterfrost_surge_trigger",
+				"name": "Shatterfrost Surge Trigger",
+				"file": "assets/sfx/shatterfrost_surge_trigger.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_collapse",
+				"name": "Astral Collapse",
+				"file": "assets/sfx/astral_collapse.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_crystal_cage",
+				"name": "Astral Crystal Cage",
+				"file": "assets/sfx/astral_crystal_cage.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_discharge",
+				"name": "Astral Discharge",
+				"file": "assets/sfx/astral_discharge.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_frost_aura",
+				"name": "Astral Frost Aura",
+				"file": "assets/sfx/astral_frost_aura.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_frost_charge",
+				"name": "Astral Frost Charge",
+				"file": "assets/sfx/astral_frost_charge.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_frostline",
+				"name": "Astral Frostline",
+				"file": "assets/sfx/astral_frostline.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_mantle",
+				"name": "Astral Mantle",
+				"file": "assets/sfx/astral_mantle.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_overdrawn",
+				"name": "Astral Overdrawn",
+				"file": "assets/sfx/astral_overdrawn.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_recrystallization",
+				"name": "Astral Recrystallization",
+				"file": "assets/sfx/astral_recrystallization.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_riftchain",
+				"name": "Astral Riftchain",
+				"file": "assets/sfx/astral_riftchain.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_soul_rend",
+				"name": "Astral Soul Rend",
+				"file": "assets/sfx/astral_soul_rend.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_windstorm_barrier",
+				"name": "Astral Windstorm Barrier",
+				"file": "assets/sfx/astral_windstorm_barrier.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_astral_wisp_ambush",
+				"name": "Astral Wisp Ambush",
+				"file": "assets/sfx/astral_wisp_ambush.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_backlash_surge",
+				"name": "Backlash Surge",
+				"file": "assets/sfx/backlash_surge.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_corruption_burst",
+				"name": "Corruption Burst",
+				"file": "assets/sfx/corruption_burst.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_frosty_trigger",
+				"name": "Frosty Trigger",
+				"file": "assets/sfx/frosty_trigger.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_rupture_spark_chain",
+				"name": "Rupture Spark Chain",
+				"file": "assets/sfx/rupture_spark_chain.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_rupture_spark_trigger",
+				"name": "Rupture Spark Trigger",
+				"file": "assets/sfx/rupture_spark_trigger.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_shatterfrost_collapse",
+				"name": "Shatterfrost Collapse",
+				"file": "assets/sfx/shatterfrost_collapse.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_shatterfrost_surge",
+				"name": "Shatterfrost Surge",
+				"file": "assets/sfx/shatterfrost_surge.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_stamina_burning_light_trigger",
+				"name": "Stamina Burning Light Trigger",
+				"file": "assets/sfx/stamina_burning_light_trigger.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_summon_astral_wisp_swarm",
+				"name": "Summon Astral Wisp Swarm",
+				"file": "assets/sfx/summon_astral_wisp_swarm.ogg"
+			},
+			{
+				"id": "arendeth_astral_magic_wisp_powered_swap",
+				"name": "Wisp Powered Swap",
+				"file": "assets/sfx/wisp_powered_swap.ogg"
 			}
 		]
 	}

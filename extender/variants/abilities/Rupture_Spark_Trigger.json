@@ -1,0 +1,20 @@
+{
+	"cast_time": 0.0,
+	"cooldown": 0.0,
+	"cost": {
+		"health": 0,
+		"stamina": 0
+	},
+	"duration": 0.0,
+	"effects": {
+		"trigger_ability": "arendeth_astral_magic_Rupture_Spark_Pulse"
+	},
+	"id": "arendeth_astral_magic_Rupture_Spark_Trigger",
+	"image": 21,
+	"name": "Rupture Spark Trigger",
+	"range": 0,
+	"skill": "arendeth_astral_magic",
+	"target": "actor",
+	"description": "Calls a Rupture Spark Pulse: a frost pulse whose force, scaling with weapon and Magic Power, tears frost sparks out of the astral.",
+	"animation": "arendeth_astral_magic_rupture_spark_trigger_fx"
+}

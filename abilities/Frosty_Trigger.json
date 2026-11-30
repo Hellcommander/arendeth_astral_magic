@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 0
 	},
-	"description": "A brief astral pulse of frost that lashes out at anything in reach, converting its chill into frostburn stacks that deepen the target's astral cold.",
+	"description": "A brief astral pulse of frost that lashes out at anything in reach, adding a frostburn stack that deepens the target's astral cold.",
 	"duration": 2.0,
 	"effects": {
 		"damage": [
@@ -17,12 +17,15 @@
 		"damage_weapon": 1.0,
 		"magic_power_damage": 1.0,
 		"ignore_party": 1,
-		"turn_damage_to_stacks": "arendeth_astral_magic_frostburn"
+		"stacker_count": 1
 	},
 	"id": "arendeth_astral_magic_Frosty_Trigger",
 	"image": 18,
 	"name": "Frosty Trigger",
 	"range": 0,
 	"skill": "arendeth_astral_magic",
-	"target": "any"
+	"target": "any",
+	"effects_keys": {
+		"stacker": "arendeth_astral_magic_frostburn"
+	}
 }

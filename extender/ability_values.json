@@ -1,0 +1,9 @@
+{
+	"abilities": {
+		"arendeth_astral_magic_Rupture_Spark_Pulse": {
+			"turn_damage_to_stacks": {
+				"secondary_value": 1.0
+			}
+		}
+	}
+}

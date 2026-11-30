@@ -24,7 +24,7 @@
 		"magic_power_damage": 0.8999999761581421,
 		"move_to_side": 4,
 		"rollback": 1,
-		"turn_damage_to_stacks": "arendeth_astral_magic_Frosty_Trigger"
+		"stacker_count": 1
 	},
 	"id": "arendeth_astral_magic_frost_charge",
 	"image": 7,
@@ -35,5 +35,8 @@
 		"offensive": 3,
 		"utility": 2
 	},
-	"target": "actor"
+	"target": "actor",
+	"effects_keys": {
+		"stacker": "arendeth_astral_magic_frosty_trigger_cast"
+	}
 }

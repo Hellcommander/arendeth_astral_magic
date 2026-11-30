@@ -32,11 +32,38 @@
 					255,
 					255
 				],
-				"delay": 0,
-				"index": 16
+				"delay": 160,
+				"index": 52
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 160,
+				"index": 53
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 160,
+				"index": 54
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 160,
+				"index": 55
 			}
 		],
-		"random_frame_start": false
+		"random_frame_start": true
 	},
 	"health": 80,
 	"id": "arendeth_astral_magic_Crystal_Cage_Bar",

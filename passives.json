@@ -82,29 +82,29 @@
 			{
 				"effect": "trigger_ability_on_cast",
 				"value": "arendeth_astral_magic_frost_charge",
-				"secondary_value": "arendeth_astral_magic_Shatterfrost_Surge",
+				"secondary_value": "arendeth_astral_magic_Rupture_Spark_Trigger",
 				"third_value": 1.0
 			},
 			{
 				"effect": "trigger_ability_on_cast",
 				"value": "arendeth_astral_magic_Astral_Frostline",
-				"secondary_value": "arendeth_astral_magic_Shatterfrost_Surge",
+				"secondary_value": "arendeth_astral_magic_Rupture_Spark_Trigger",
 				"third_value": 0.5
 			},
 			{
 				"effect": "trigger_ability_on_cast",
 				"value": "arendeth_astral_magic_riftchain",
-				"secondary_value": "arendeth_astral_magic_Shatterfrost_Surge",
+				"secondary_value": "arendeth_astral_magic_Rupture_Spark_Trigger",
 				"third_value": 1.0
 			},
 			{
 				"effect": "trigger_ability_on_cast",
 				"value": "arendeth_astral_magic_Astral_Collapse",
-				"secondary_value": "arendeth_astral_magic_Shatterfrost_Surge",
+				"secondary_value": "arendeth_astral_magic_Rupture_Spark_Trigger",
 				"third_value": 1.0
 			}
 		],
-		"description": "Casting Frost Charge, Frostline, Riftchain or Astral Collapse can trigger Shatterfrost Surge, tearing a swarm of frost sparks out of the astral (100%, 50%, 100% and 100% chance respectively)."
+		"description": "Casting Frost Charge, Frostline, Riftchain or Astral Collapse can trigger a Rupture Spark Trigger (100%, 50%, 100% and 100% chance respectively): a frost pulse that scales with weapon and Magic Power and tears frost sparks out of the astral through Shatterfrost Surge."
 	},
 	{
 		"id": "arendeth_astral_magic_cold_reclamation",
@@ -255,7 +255,7 @@
 			{
 				"effect": "magic_power_per_entity",
 				"value": "arendeth_astral_magic_Astral_Wisp_Rupture_Spark",
-				"secondary_value": 200
+				"secondary_value": 10
 			}
 		],
 		"description": "Each Shatterfrost Spark adds to your Magic Power."
@@ -464,7 +464,7 @@
 	{
 		"id": "arendeth_astral_magic_Fire_Elemental_Nature",
 		"name": "Living Flame",
-		"image": 18,
+		"image": 25,
 		"effects": [
 			{
 				"effect": "immunity",
@@ -481,7 +481,7 @@
 	{
 		"id": "arendeth_astral_magic_Air_Elemental_Nature",
 		"name": "Living Wind",
-		"image": 16,
+		"image": 24,
 		"effects": [
 			{
 				"effect": "immunity",
@@ -493,7 +493,7 @@
 	{
 		"id": "arendeth_astral_magic_Storm_Elemental_Nature",
 		"name": "Living Storm",
-		"image": 14,
+		"image": 23,
 		"effects": [
 			{
 				"effect": "immunity",
@@ -505,7 +505,7 @@
 	{
 		"id": "arendeth_astral_magic_Earth_Elemental_Nature",
 		"name": "Living Stone",
-		"image": 19,
+		"image": 26,
 		"effects": [
 			{
 				"effect": "immunity",

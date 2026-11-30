@@ -14,7 +14,7 @@
 		"damage_type": "frost",
 		"damage_weapon": 0.699999988079071,
 		"magic_power_damage": 0.699999988079071,
-		"turn_damage_to_stacks": "arendeth_astral_magic_Shatterfrost_Surge"
+		"stacker_count": 1
 	},
 	"id": "arendeth_astral_magic_Rupture_Spark_Trigger",
 	"image": 21,
@@ -22,6 +22,9 @@
 	"range": 0,
 	"skill": "arendeth_astral_magic",
 	"target": "actor",
-	"description": "A frost pulse that deals ::damage ::damage_type damage, scaling with weapon and Magic Power. The damage is converted into stacks that feed the Shatterfrost Surge.",
-	"animation": "arendeth_astral_magic_rupture_spark_trigger_fx"
+	"description": "A frost pulse that deals ::damage ::damage_type damage, scaling with weapon and Magic Power. Each creature it hits calls a Shatterfrost Surge, tearing a frost spark out of the astral.",
+	"animation": "arendeth_astral_magic_rupture_spark_trigger_fx",
+	"effects_keys": {
+		"stacker": "arendeth_astral_magic_shatterfrost_surge_cast"
+	}
 }

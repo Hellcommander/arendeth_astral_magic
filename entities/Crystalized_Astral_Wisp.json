@@ -31,7 +31,7 @@
 	"health": 500,
 	"id": "arendeth_astral_magic_Crystalized_Astral_Wisp",
 	"item": {
-		"image": 1,
+		"image": 6,
 		"type": 16
 	},
 	"light_source": {

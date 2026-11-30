@@ -1,0 +1,29 @@
+{
+	"cast_time": 0.0,
+	"cooldown": 0.0,
+	"cost": {
+		"health": 0,
+		"stamina": 0
+	},
+	"duration": 0.0,
+	"effects": {
+		"damage": [
+			2,
+			5
+		],
+		"damage_type": "frost",
+		"damage_weapon": 0.699999988079071,
+		"magic_power_damage": 0.699999988079071
+	},
+	"id": "arendeth_astral_magic_Rupture_Spark_Pulse",
+	"image": 21,
+	"name": "Rupture Spark Pulse",
+	"range": 0,
+	"skill": "arendeth_astral_magic",
+	"target": "actor",
+	"description": "A frost pulse whose ::damage ::damage_type force, scaling with weapon and Magic Power, is turned into stacks instead of damage: every 5 stacks call a Shatterfrost Surge (up to 10).",
+	"animation": "arendeth_astral_magic_rupture_spark_trigger_fx",
+	"effects_keys": {
+		"turn_damage_to_stacks": "arendeth_astral_magic_shatterfrost_surge_cast"
+	}
+}

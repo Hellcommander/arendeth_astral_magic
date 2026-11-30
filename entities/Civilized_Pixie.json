@@ -97,11 +97,38 @@
 					255,
 					255
 				],
-				"delay": 0,
-				"index": 14
+				"delay": 180,
+				"index": 44
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 180,
+				"index": 45
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 180,
+				"index": 46
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 180,
+				"index": 47
 			}
 		],
-		"random_frame_start": false
+		"random_frame_start": true
 	},
 	"health": 115,
 	"humanoid": {

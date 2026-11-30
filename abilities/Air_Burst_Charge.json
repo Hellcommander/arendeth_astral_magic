@@ -15,13 +15,15 @@
 		],
 		"damage_type": "electricity",
 		"magic_power_damage": 1.0,
-		"stacker": "core_2_Lightning_2",
 		"vulnerable": 1
 	},
 	"id": "arendeth_astral_magic_Air_Burst_Charge",
-	"image": 0,
+	"image": 27,
 	"name": "Storm Burst Charge",
 	"range": 6,
 	"skill": "",
-	"target": "health"
+	"target": "health",
+	"effects_keys": {
+		"stacker": "arendeth_astral_magic_lightning_cast"
+	}
 }

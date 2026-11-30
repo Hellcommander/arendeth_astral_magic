@@ -20,13 +20,15 @@
 		],
 		"damage_type": "frost",
 		"damage_weapon": 0.4000000059604645,
-		"magic_power_damage": 0.4000000059604645,
-		"stacker": "arendeth_astral_magic_Frosty_Trigger"
+		"magic_power_damage": 0.4000000059604645
 	},
 	"id": "arendeth_astral_magic_Rupture_Spark_Chain",
 	"image": 20,
 	"name": "Rupture Spark Chain",
 	"range": 7,
 	"skill": "arendeth_astral_magic",
-	"target": "actor"
+	"target": "actor",
+	"effects_keys": {
+		"stacker": "arendeth_astral_magic_frosty_trigger_cast"
+	}
 }

@@ -21,7 +21,7 @@
 		"ignore_party": 1,
 		"magic_power_damage": 0.75,
 		"pierce": 1,
-		"stacker": "arendeth_astral_astral_fatigue"
+		"stacker_target": "self"
 	},
 	"id": "arendeth_astral_magic_Astral_Frostline",
 	"image": 8,
@@ -32,5 +32,8 @@
 		"offensive": 1,
 		"utility": 1
 	},
-	"target": "cone"
+	"target": "cone",
+	"effects_keys": {
+		"stacker": "arendeth_astral_astral_fatigue"
+	}
 }

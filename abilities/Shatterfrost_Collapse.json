@@ -21,13 +21,15 @@
 		"knockback_damage_percent": 2.0,
 		"magic_power_damage": 0.4000000059604645,
 		"pierce": 1,
-		"pull_target": 2,
-		"stacker": "arendeth_astral_magic_Frosty_Trigger"
+		"pull_target": 2
 	},
 	"id": "arendeth_astral_magic_Shatterfrost_Collapse",
 	"image": 22,
 	"name": "Shatterfrost Collapse",
 	"range": 5,
 	"skill": "arendeth_astral_magic",
-	"target": "actor"
+	"target": "actor",
+	"effects_keys": {
+		"stacker": "arendeth_astral_magic_frosty_trigger_cast"
+	}
 }

@@ -35,10 +35,10 @@
 				"secondary_value": 0.1
 			}
 		],
-		"max_stacks": 9999,
+		"max_stacks": 20,
 		"duration": 8,
 		"apply_caster": false,
-		"description": "The cold of the astral gets harsher the more it stacks up"
+		"description": "The cold of the astral gets harsher the more it stacks up, to a maximum of 20 stacks."
 	},
 	{
 		"id": "arendeth_astral_magic_astral_wisp_rupture_sparks_stacks",
@@ -85,5 +85,49 @@
 		"duration": 10,
 		"apply_caster": false,
 		"description": "Corruption builds up over time, weakening the target."
+	},
+	{
+		"id": "arendeth_astral_magic_frosty_trigger_cast",
+		"name": "Frosty Trigger Cast",
+		"image": 3,
+		"effects": [],
+		"max_stacks": 1,
+		"on_max_stacks_cast": "arendeth_astral_magic_Frosty_Trigger",
+		"max_stacks_cast_unlock": false,
+		"apply_caster": false,
+		"description": "Each creature hit gets a Frosty Trigger cast at it, deepening its frostburn."
+	},
+	{
+		"id": "arendeth_astral_magic_shatterfrost_surge_cast",
+		"name": "Shatterfrost Surge Cast",
+		"image": 2,
+		"effects": [],
+		"max_stacks": 1,
+		"on_max_stacks_cast": "arendeth_astral_magic_Shatterfrost_Surge",
+		"max_stacks_cast_unlock": false,
+		"apply_caster": false,
+		"description": "Each creature hit calls a Shatterfrost Surge at it."
+	},
+	{
+		"id": "arendeth_astral_magic_stamina_burning_light_cast",
+		"name": "Burning Light Trigger Cast",
+		"image": 3,
+		"effects": [],
+		"max_stacks": 1,
+		"on_max_stacks_cast": "arendeth_astral_magic_Stamina_Burning_Light_Trigger",
+		"max_stacks_cast_unlock": false,
+		"apply_caster": false,
+		"description": "Each creature hit gets a Stamina Burning Light Trigger cast at it."
+	},
+	{
+		"id": "arendeth_astral_magic_lightning_cast",
+		"name": "Lightning Cast",
+		"image": 0,
+		"effects": [],
+		"max_stacks": 1,
+		"on_max_stacks_cast": "core_2_Lightning_2",
+		"max_stacks_cast_unlock": false,
+		"apply_caster": false,
+		"description": "Each creature hit gets a Lightning cast at it."
 	}
 ]
