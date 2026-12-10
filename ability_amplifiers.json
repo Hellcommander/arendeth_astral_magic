@@ -95,7 +95,7 @@
 		"image": 5,
 		"effects": [
 			{
-				"effect": "move_side",
+				"effect": "move_to_side",
 				"value": 1
 			}
 		],
@@ -109,7 +109,7 @@
 		"image": 6,
 		"effects": [
 			{
-				"effect": "move_side",
+				"effect": "move_to_side",
 				"value": 2
 			}
 		],
@@ -123,7 +123,7 @@
 		"image": 7,
 		"effects": [
 			{
-				"effect": "move_side",
+				"effect": "move_to_side",
 				"value": 3
 			}
 		],
@@ -137,7 +137,7 @@
 		"image": 8,
 		"effects": [
 			{
-				"effect": "move_side",
+				"effect": "move_to_side",
 				"value": 4
 			}
 		],

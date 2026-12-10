@@ -2,6 +2,9 @@
 
 ## Unreleased (2026-11-14)
 
+### Fixed (2026-12-05, found by a scan of effect names against the 0.10.7 game; not yet tested in game)
+- The four Astral Sidestep amplifiers now shift you sideways (move_to_side, the game's own key; move_side did nothing).
+
 ### Added
 - Custom sound effects for 26 abilities (Stable Audio, built from Noise Alchemy / Dark Fantasy Studio reference sounds; credit in the mod description). Mod combat sounds are new to Soulash 2, so please report any ability that plays no sound.
 - Optional Soulash Extender version (needs the Variants, ExtraEffects and EffectValues plugins): Rupture Spark Trigger becomes a Rupture Spark Pulse whose Magic Power-scaled force calls one Shatterfrost Surge per 5 stacks (up to 10), and Shatterfrost Sparks and Astral Wisps are empowered by your Magic Power (Astral Empowerment: +1% damage and +1 Endurance per 4 Magic Power). Not yet tested in game.
