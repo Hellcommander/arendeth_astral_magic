@@ -1,7 +1,7 @@
 {
 	"duration": 2.0,
 	"effects": {
-		"summon_count": 150
+		"summon_count": 15
 	},
 	"effects_keys": {
 		"summon": "arendeth_astral_magic_Astral_Wisp_Rupture_Spark"
@@ -12,7 +12,7 @@
 	"range": 0,
 	"skill": "arendeth_astral_magic",
 	"target": "actor",
-	"description": "Tears frost sparks out of the astral: summons up to 150 Rupture Sparks for 2 turns.",
+	"description": "Tears frost sparks out of the astral: summons up to 15 Rupture Sparks for 2 turns.",
 	"animation": "arendeth_astral_magic_shatterfrost_surge_fx",
 	"cast_time": 0.0,
 	"cooldown": 0.0,

@@ -6,10 +6,9 @@
 		"health": 1,
 		"stamina": 6
 	},
-	"description": "You collapse the unstable astral influence building within you, clearing all Astral Fatigue in a controlled release. The disruption chills your body and shifts your position as astral space momentarily destabilizes.",
+	"description": "Chill yourself and shift sideways. With Astral Perception, also reveal nearby magical creatures. Fatigue fades after 10 turns without refreshing it. At 15 stacks you become Overdrawn.",
 	"duration": 5.0,
 	"effects": {
-		"effect_per_stack": "10",
 		"frostbite": 1,
 		"move_to_side": 2
 	},

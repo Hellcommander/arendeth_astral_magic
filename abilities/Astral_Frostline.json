@@ -21,7 +21,8 @@
 		"ignore_party": 1,
 		"magic_power_damage": 0.75,
 		"pierce": 1,
-		"stacker_target": "self"
+		"stacker_target": "self",
+		"stacker_count": 1
 	},
 	"id": "arendeth_astral_magic_Astral_Frostline",
 	"image": 8,

@@ -11,7 +11,7 @@
 		],
 		"max_stacks": 15,
 		"on_max_stacks_cast": "arendeth_astral_magic_Astral_Overdrawn",
-		"max_stacks_cast_unlock": true,
+		"max_stacks_cast_unlock": false,
 		"duration": 10,
 		"apply_caster": true,
 		"description": "Overuse of astral channels slows your attacks by 0.01 turn per stack, up to 15. At 15 stacks it erupts as Astral Overdrawn. Lasts 10 turns if not refreshed."
@@ -81,7 +81,7 @@
 		],
 		"max_stacks": 5,
 		"on_max_stacks_cast": "arendeth_astral_magic_Corruption_Burst",
-		"max_stacks_cast_unlock": true,
+		"max_stacks_cast_unlock": false,
 		"duration": 10,
 		"apply_caster": false,
 		"description": "Corruption builds up over time, weakening the target."

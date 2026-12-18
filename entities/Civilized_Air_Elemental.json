@@ -1,7 +1,8 @@
 {
 	"ability_user": [
 		"arendeth_astral_magic_Air_Gale_Thrust",
-		"arendeth_astral_magic_Air_Gust_Cut"
+		"arendeth_astral_magic_Air_Gust_Cut",
+		"arendeth_astral_magic_MiniCyclone"
 	],
 	"armor": {
 		"acid": 0,

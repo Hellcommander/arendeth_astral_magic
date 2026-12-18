@@ -1,18 +1,5 @@
 {
-	"control_actions": [
-		{
-			"id": "arendeth_tame_magic",
-			"name": "Tame Magical Creature",
-			"description": "Use your willpower to attempt taming a magical creature. This action requires an empty companion slot and takes 2 turns.",
-			"image": 1,
-			"tags": ["3"],
-			"success_animation": "core_2_Take_Control",
-			"success_message": "{} becomes your new companion!",
-			"failure_ability": "",
-			"failure_message": "[{}%] You were unable to take control of {} beware of possible backlash."
-		}
-	],
-	"races": [ 
+	"races": [
 		{
 			"ages": {
 				"adult": 25,
@@ -40,8 +27,7 @@
 				"recruit": "arendeth_astral_magic_Civilized_Air_Elemental"
 			},
 			"orphan_surname": "of the Air",
-			"passives": [
-			],
+			"passives": [],
 			"playable": false,
 			"recipes": [],
 			"settlement": {
@@ -70,64 +56,63 @@
 				"3"
 			]
 		},
-	{
-		"ages": {
-			"adult": 25,
-			"child": 1,
-			"elder": 1200
-		},
-		"description": "",
-		"id": "arendeth_astral_civ_fae",
-		"image": 47,
-		"items": [],
-		"name": "Fae",
-		"names": {
-			"female": "npc/names/magical_being_female.txt",
-			"male": "npc/names/magical_being_male.txt",
-			"settlements": "npc/settlements/magical_being_settlements.json",
-			"states": "npc/states/magical_being.json",
-			"surnames": "npc/surnames/magical_being.json"
-		},
-		"base_entities": {
-			"adult": "arendeth_astral_magic_Civilized_Pixie",
-			"adventurer": "arendeth_astral_magic_Civilized_Pixie",
-			"child": "arendeth_astral_magic_Civilized_Pixie",
-			"leader": "arendeth_astral_magic_Civilized_Pixie",
-			"rebel": "arendeth_astral_magic_Civilized_Pixie",
-			"recruit": "arendeth_astral_magic_Civilized_Pixie"
-		},
-		"orphan_surname": "of the Fae",
-		"passives": [
-		],
-		"playable": false,
-		"recipes": [],
-		"settlement": {
-			"aggression_default": false,
-			"birth_cost": {
-				"amount": 40,
-				"max_population": 100,
-				"resource_type": 6
+		{
+			"ages": {
+				"adult": 25,
+				"child": 1,
+				"elder": 1200
 			},
-			"buyout": false,
-			"caravan_image": 134,
-			"center_id": "204",
-			"collapse_on_leader_death": false,
-			"disabled_trading": false,
-			"max": 1,
-			"migration": false,
-			"single_family": true,
-			"start_spawn_rate": 0.0,
-			"war_causes": []
-		},
-		"statistics": {
-			"endurance": 2,
-			"strength": 2
-		},
-		"tags": [
-			"3"
+			"description": "",
+			"id": "arendeth_astral_civ_fae",
+			"image": 47,
+			"items": [],
+			"name": "Fae",
+			"names": {
+				"female": "npc/names/magical_being_female.txt",
+				"male": "npc/names/magical_being_male.txt",
+				"settlements": "npc/settlements/magical_being_settlements.json",
+				"states": "npc/states/magical_being.json",
+				"surnames": "npc/surnames/magical_being.json"
+			},
+			"base_entities": {
+				"adult": "arendeth_astral_magic_Civilized_Pixie",
+				"adventurer": "arendeth_astral_magic_Civilized_Pixie",
+				"child": "arendeth_astral_magic_Civilized_Pixie",
+				"leader": "arendeth_astral_magic_Civilized_Pixie",
+				"rebel": "arendeth_astral_magic_Civilized_Pixie",
+				"recruit": "arendeth_astral_magic_Civilized_Pixie"
+			},
+			"orphan_surname": "of the Fae",
+			"passives": [],
+			"playable": false,
+			"recipes": [],
+			"settlement": {
+				"aggression_default": false,
+				"birth_cost": {
+					"amount": 40,
+					"max_population": 100,
+					"resource_type": 6
+				},
+				"buyout": false,
+				"caravan_image": 134,
+				"center_id": "204",
+				"collapse_on_leader_death": false,
+				"disabled_trading": false,
+				"max": 1,
+				"migration": false,
+				"single_family": true,
+				"start_spawn_rate": 0.0,
+				"war_causes": []
+			},
+			"statistics": {
+				"endurance": 2,
+				"strength": 2
+			},
+			"tags": [
+				"3"
 			]
 		},
-	{
+		{
 			"ages": {
 				"adult": 25,
 				"child": 1,
@@ -147,41 +132,40 @@
 			},
 			"base_entities": {
 				"adult": "arendeth_astral_magic_Civilized_Storm_Elemental",
-			"adventurer": "arendeth_astral_magic_Civilized_Storm_Elemental",
-			"child": "arendeth_astral_magic_Civilized_Storm_Elemental",
-			"leader": "arendeth_astral_magic_Civilized_Storm_Elemental",
-			"rebel": "arendeth_astral_magic_Civilized_Storm_Elemental",
-			"recruit": "arendeth_astral_magic_Civilized_Storm_Elemental"
-		},
-		"orphan_surname": "of the Storm",
-		"passives": [
-		],
-		"playable": false,
-		"recipes": [],
-		"settlement": {
-			"aggression_default": false,
-			"birth_cost": {
-				"amount": 40,
-				"max_population": 100,
-				"resource_type": 6
+				"adventurer": "arendeth_astral_magic_Civilized_Storm_Elemental",
+				"child": "arendeth_astral_magic_Civilized_Storm_Elemental",
+				"leader": "arendeth_astral_magic_Civilized_Storm_Elemental",
+				"rebel": "arendeth_astral_magic_Civilized_Storm_Elemental",
+				"recruit": "arendeth_astral_magic_Civilized_Storm_Elemental"
 			},
-			"buyout": false,
-			"caravan_image": 134,
-			"center_id": "204",
-			"collapse_on_leader_death": false,
-			"disabled_trading": false,
-			"max": 1,
-			"migration": false,
-			"single_family": true,
-			"start_spawn_rate": 0.0,
-			"war_causes": []
-		},
-		"statistics": {
-			"endurance": 2,
-			"strength": 2
-		},
+			"orphan_surname": "of the Storm",
+			"passives": [],
+			"playable": false,
+			"recipes": [],
+			"settlement": {
+				"aggression_default": false,
+				"birth_cost": {
+					"amount": 40,
+					"max_population": 100,
+					"resource_type": 6
+				},
+				"buyout": false,
+				"caravan_image": 134,
+				"center_id": "204",
+				"collapse_on_leader_death": false,
+				"disabled_trading": false,
+				"max": 1,
+				"migration": false,
+				"single_family": true,
+				"start_spawn_rate": 0.0,
+				"war_causes": []
+			},
+			"statistics": {
+				"endurance": 2,
+				"strength": 2
+			},
 			"tags": [
-					"3"
+				"3"
 			]
 		},
 		{
@@ -211,32 +195,31 @@
 				"recruit": "arendeth_astral_magic_Civilized_Earth_Elemental"
 			},
 			"orphan_surname": "of the Earth",
-			"passives": [
-			],
+			"passives": [],
 			"playable": false,
 			"recipes": [],
 			"settlement": {
-			"aggression_default": false,
-			"birth_cost": {
-				"amount": 40,
-				"max_population": 100,
-				"resource_type": 6
+				"aggression_default": false,
+				"birth_cost": {
+					"amount": 40,
+					"max_population": 100,
+					"resource_type": 6
+				},
+				"buyout": false,
+				"caravan_image": 134,
+				"center_id": "204",
+				"collapse_on_leader_death": false,
+				"disabled_trading": false,
+				"max": 1,
+				"migration": false,
+				"single_family": true,
+				"start_spawn_rate": 0.0,
+				"war_causes": []
 			},
-			"buyout": false,
-			"caravan_image": 134,
-			"center_id": "204",
-			"collapse_on_leader_death": false,
-			"disabled_trading": false,
-			"max": 1,
-			"migration": false,
-			"single_family": true,
-			"start_spawn_rate": 0.0,
-			"war_causes": []
-		},
 			"statistics": {
 				"endurance": 2,
 				"strength": 2
-				},
+			},
 			"tags": [
 				"3"
 			]
@@ -264,12 +247,11 @@
 				"adventurer": "arendeth_astral_magic_Civilized_Fire_Elemental",
 				"child": "arendeth_astral_magic_Civilized_Fire_Elemental",
 				"leader": "arendeth_astral_magic_Civilized_Fire_Elemental",
-			"rebel": "arendeth_astral_magic_Civilized_Fire_Elemental",
-			"recruit": "arendeth_astral_magic_Civilized_Fire_Elemental"
+				"rebel": "arendeth_astral_magic_Civilized_Fire_Elemental",
+				"recruit": "arendeth_astral_magic_Civilized_Fire_Elemental"
 			},
 			"orphan_surname": "of the Fire",
-			"passives": [
-			],
+			"passives": [],
 			"playable": false,
 			"recipes": [],
 			"settlement": {
@@ -284,11 +266,11 @@
 				"center_id": "204",
 				"collapse_on_leader_death": false,
 				"disabled_trading": false,
-			"max": 1,
-			"migration": false,
-			"single_family": true,
-			"start_spawn_rate": 0.0,
-			"war_causes": []
+				"max": 1,
+				"migration": false,
+				"single_family": true,
+				"start_spawn_rate": 0.0,
+				"war_causes": []
 			},
 			"statistics": {
 				"endurance": 2,
@@ -303,7 +285,7 @@
 				"adult": 25,
 				"child": 1,
 				"elder": 1200
-		},
+			},
 			"description": "",
 			"id": "arendeth_astral_wisp_race",
 			"image": 47,
@@ -325,27 +307,26 @@
 				"recruit": "arendeth_astral_magic_Wild_Friendly_Astral_Wisp"
 			},
 			"orphan_surname": "of the Magic",
-			"passives": [
-			],
+			"passives": [],
 			"playable": false,
 			"recipes": [],
 			"settlement": {
 				"aggression_default": false,
 				"birth_cost": {
-				"amount": 40,
-				"max_population": 100,
-				"resource_type": 6
-			},
-			"buyout": false,
-			"caravan_image": 134,
-			"center_id": "204",
-			"collapse_on_leader_death": false,
-			"disabled_trading": false,
-			"max": 1,
-			"migration": false,
-			"single_family": true,
-			"start_spawn_rate": 0.0,
-			"war_causes": []
+					"amount": 40,
+					"max_population": 100,
+					"resource_type": 6
+				},
+				"buyout": false,
+				"caravan_image": 134,
+				"center_id": "204",
+				"collapse_on_leader_death": false,
+				"disabled_trading": false,
+				"max": 1,
+				"migration": false,
+				"single_family": true,
+				"start_spawn_rate": 0.0,
+				"war_causes": []
 			},
 			"statistics": {
 				"endurance": 2,
@@ -367,12 +348,12 @@
 			"items": [],
 			"name": "Animated Items",
 			"names": {
-			"female": "npc/names/magical_being_female.txt",
-			"male": "npc/names/magical_being_male.txt",
-			"settlements": "npc/settlements/magical_being_settlements.json",
-			"states": "npc/states/magical_being.json",
-			"surnames": "npc/surnames/magical_being.json"
-		},
+				"female": "npc/names/magical_being_female.txt",
+				"male": "npc/names/magical_being_male.txt",
+				"settlements": "npc/settlements/magical_being_settlements.json",
+				"states": "npc/states/magical_being.json",
+				"surnames": "npc/surnames/magical_being.json"
+			},
 			"base_entities": {
 				"adult": "arendeth_astral_magic_Civilized_Animated_Armor",
 				"adventurer": "arendeth_astral_magic_Civilized_Animated_Armor",
@@ -382,8 +363,7 @@
 				"recruit": "arendeth_astral_magic_Civilized_Animated_Armor"
 			},
 			"orphan_surname": "of the Magic Items",
-			"passives": [
-			],
+			"passives": [],
 			"playable": false,
 			"recipes": [],
 			"settlement": {
@@ -392,7 +372,7 @@
 					"amount": 40,
 					"max_population": 100,
 					"resource_type": 6
-			},
+				},
 				"buyout": false,
 				"caravan_image": 134,
 				"center_id": "204",
@@ -411,6 +391,21 @@
 			"tags": [
 				"3"
 			]
+		}
+	],
+	"control_actions": [
+		{
+			"id": "arendeth_tame_magic",
+			"name": "Tame Magical Creature",
+			"description": "Use your willpower to attempt taming a magical creature. This action requires an empty companion slot and takes 2 turns.",
+			"image": 1,
+			"tags": [
+				"3"
+			],
+			"success_animation": "core_2_Take_Control",
+			"success_message": "{} becomes your new companion!",
+			"failure_ability": "arendeth_astral_magic_Backlash_Surge",
+			"failure_message": "[{}%] You were unable to take control of {} beware of possible backlash."
 		}
 	],
 	"tags": [

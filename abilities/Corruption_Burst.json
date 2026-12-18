@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 0
 	},
-	"description": "On failed control, the target releases a brief corruption shockwave, striking all creatures in a one-tile square around it except its own allies. The burst lasts 1 turn and leaves nearby foes disoriented while the target's party remains unharmed.",
+	"description": "At five Corruption stacks, the affected creature suffers a burst of corruption.",
 	"duration": 1.0,
 	"effects": {
 		"corrupt": 1

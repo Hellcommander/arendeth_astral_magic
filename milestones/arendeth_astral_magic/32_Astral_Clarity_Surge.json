@@ -1,16 +1,19 @@
 {
-  "id": "arendeth_astral_magic_Astral_Clarity_Surge",
-  "name": "Astral Clarity Surge",
-  "requirements": {
-    "milestones": [],
-    "skill": 32
-  },
-  "rewards": [
-    {
-      "amplifier": "Astral_Clarity_Surge"
-    }
-  ],
-  "skill_id": "arendeth_astral_magic",
-  "steps": [],
-  "steps_type": 0
+	"id": "arendeth_astral_magic_Astral_Clarity_Surge",
+	"name": "Astral Clarity Surge",
+	"requirements": {
+		"milestones": [],
+		"skill": 32
+	},
+	"rewards": [
+		{
+			"amplifier": "Astral_Clarity_Surge"
+		},
+		{
+			"amplifier": "Astral_Tempo_Break"
+		}
+	],
+	"skill_id": "arendeth_astral_magic",
+	"steps": [],
+	"steps_type": 0
 }

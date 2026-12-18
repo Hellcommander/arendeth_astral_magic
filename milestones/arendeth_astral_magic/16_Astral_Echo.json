@@ -1,16 +1,19 @@
 {
-  "id": "arendeth_astral_Echo",
-  "name": "Astral Echo",
-  "requirements": {
-    "milestones": [],
-    "skill": 16
-  },
-  "rewards": [
-    {
-      "amplifier": "arendeth_astral_echo"
-    }
-  ],
-  "skill_id": "arendeth_astral_magic",
-  "steps": [],
-  "steps_type": 0
+	"id": "arendeth_astral_Echo",
+	"name": "Astral Echo",
+	"requirements": {
+		"milestones": [],
+		"skill": 16
+	},
+	"rewards": [
+		{
+			"amplifier": "arendeth_astral_echo"
+		},
+		{
+			"passive": "arendeth_astral_magic_Astral_Echo"
+		}
+	],
+	"skill_id": "arendeth_astral_magic",
+	"steps": [],
+	"steps_type": 0
 }

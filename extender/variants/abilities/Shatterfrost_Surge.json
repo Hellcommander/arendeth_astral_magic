@@ -1,7 +1,7 @@
 {
 	"duration": 2.0,
 	"effects": {
-		"summon_count": 150,
+		"summon_count": 15,
 		"summon_magic_stacker": "arendeth_astral_magic_astral_empowerment",
 		"summon_magic_ratio": 0.25
 	},
@@ -14,7 +14,7 @@
 	"range": 0,
 	"skill": "arendeth_astral_magic",
 	"target": "actor",
-	"description": "Tears frost sparks out of the astral: summons up to 150 Rupture Sparks for 2 turns. Each spark is empowered by your Magic Power.",
+	"description": "Summon up to 15 empowered Rupture Sparks for 2 turns per surge. A pulse can produce at most 10 surges.",
 	"animation": "arendeth_astral_magic_shatterfrost_surge_fx",
 	"cast_time": 0.0,
 	"cooldown": 0.0,

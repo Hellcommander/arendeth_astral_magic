@@ -21,7 +21,7 @@
 	"range": 0,
 	"skill": "arendeth_astral_magic",
 	"target": "actor",
-	"description": "A frost pulse whose ::damage ::damage_type force, scaling with weapon and Magic Power, is turned into stacks instead of damage: every 5 stacks call a Shatterfrost Surge (up to 10).",
+	"description": "Convert ::damage ::damage_type force into stacks. A positive hit calls at least one Shatterfrost Surge, scaling to one per 5 stacks, up to 10 surges.",
 	"animation": "arendeth_astral_magic_rupture_spark_trigger_fx",
 	"effects_keys": {
 		"turn_damage_to_stacks": "arendeth_astral_magic_shatterfrost_surge_cast"

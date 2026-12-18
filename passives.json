@@ -36,18 +36,18 @@
 		"effects": [
 			{
 				"effect": "stamina_regen",
-				"value": "1"
+				"value": 1
 			},
 			{
-				"effect": "stamina",
-				"value": "25"
+				"effect": "max_stamina",
+				"value": 40
 			},
 			{
 				"effect": "health_for_stamina",
-				"value": 0.05
+				"value": 0.1
 			}
 		],
-		"description": "The Party will regenerate an extra 1 stamina a turn, have a extra 40 max stamina, and regain 10% of the stamina costs of abilities in health"
+		"description": "Party members regenerate 1 extra stamina per turn, gain 40 maximum stamina and recover health equal to 10% of ability stamina costs."
 	},
 	{
 		"id": "arendeth_astral_magic_astral_resonance",
@@ -152,24 +152,31 @@
 		"image": 8,
 		"effects": [
 			{
-				"effect": "chance",
-				"value": 0.08,
-				"secondary_value": {
-					"effect": "repeat_ability",
-					"value": 1
-				}
+				"effect": "trigger_ability_on_cast",
+				"value": "arendeth_astral_magic_Astral_Frostline",
+				"secondary_value": "arendeth_astral_magic_Echo_Astral_Frostline",
+				"third_value": 0.08
 			},
 			{
-				"effect": "chance",
-				"value": 0.08,
-				"secondary_value": {
-					"effect": "consume_stacks",
-					"value": "arendeth_astral_astral_fatigue",
-					"third_value": 1
-				}
+				"effect": "trigger_ability_on_cast",
+				"value": "arendeth_astral_magic_riftchain",
+				"secondary_value": "arendeth_astral_magic_Echo_Astral_Riftchain",
+				"third_value": 0.08
+			},
+			{
+				"effect": "trigger_ability_on_cast",
+				"value": "arendeth_astral_magic_Astral_Collapse",
+				"secondary_value": "arendeth_astral_magic_Echo_Astral_Collapse",
+				"third_value": 0.08
+			},
+			{
+				"effect": "trigger_ability_on_cast",
+				"value": "arendeth_astral_magic_Astral_Soul_Rend",
+				"secondary_value": "arendeth_astral_magic_Echo_Astral_Soul_Rend",
+				"third_value": 0.08
 			}
 		],
-		"description": "8% chance to repeat the ability you cast, and 8% chance to consume 1 stack of Astral Fatigue."
+		"description": "Frostline, Riftchain, Collapse and Soul Rend have an 8% chance to echo once. Echoes retain the original fatigue cost."
 	},
 	{
 		"id": "arendeth_astral_magic_Astral_Command_Nexus",
@@ -192,16 +199,16 @@
 			},
 			{
 				"effect": "trigger_ability_on_cast",
-				"value": "core_2_Spectral_Chain",
-				"secondary_value": 15,
-				"third_value": 1.0
+				"value": "arendeth_astral_magic_riftchain",
+				"secondary_value": "core_2_Spectral_Chain",
+				"third_value": 0.15
 			},
 			{
 				"effect": "companion",
 				"value": 1
 			}
 		],
-		"description": "You can see stamina, frostbite is 15% stronger, enemies resist frost 20% less, casting can trigger Spectral Chain, and you can command an extra companion."
+		"description": "Astral Riftchain has a 15% chance to cast Spectral Chain. See stamina, strengthen frostbite by 15%, reduce enemy frost resistance by 20% and command one extra companion."
 	},
 	{
 		"id": "arendeth_astral_magic_Astral_Command",
@@ -209,7 +216,7 @@
 		"image": 10,
 		"effects": [
 			{
-				"effect": "ally_command",
+				"effect": "companion",
 				"value": 1
 			},
 			{
@@ -225,8 +232,7 @@
 				"value": 2
 			}
 		],
-		"range": 2.0,
-		"description": "Your astral authority strengthens, granting command over an additional companion while expanding your sight and spell range. A 30% of of health is restored based on stamina cost."
+		"description": "Gain a companion slot, 2 sight and 2 range. Recover health equal to 30% of stamina spent."
 	},
 	{
 		"id": "arendeth_astral_magic_Astral_Insight",
@@ -266,11 +272,25 @@
 		"image": 13,
 		"effects": [
 			{
-				"effect": "Sense",
-				"value": "Magic"
+				"effect": "trigger_ability_on_cast",
+				"value": "arendeth_astral_magic_Astral_Mantle",
+				"secondary_value": "arendeth_astral_magic_Sense_Magic_Pulse",
+				"third_value": 1.0
+			},
+			{
+				"effect": "trigger_ability_on_cast",
+				"value": "arendeth_astral_magic_Astral_Windstorm_Barrier",
+				"secondary_value": "arendeth_astral_magic_Sense_Magic_Pulse",
+				"third_value": 1.0
+			},
+			{
+				"effect": "trigger_ability_on_cast",
+				"value": "arendeth_astral_magic_Astral_Discharge",
+				"secondary_value": "arendeth_astral_magic_Sense_Magic_Pulse",
+				"third_value": 1.0
 			}
 		],
-		"description": "Your astral senses can feel nearby magic."
+		"description": "Casting Astral Mantle, Windstorm Barrier or Astral Discharge reveals nearby magical creatures."
 	},
 	{
 		"id": "arendeth_astral_magic_Civilized_Storm_Elemental_Crafting",

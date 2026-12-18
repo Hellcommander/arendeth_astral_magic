@@ -1,16 +1,19 @@
 {
-  "id": "arendeth_astral_magic_astral_backstep",
-  "name": "Astral Burn Stamina",
-  "requirements": {
-    "milestones": [],
-    "skill": 11
-  },
-  "rewards": [
-    {
-      "amplifier": "arendeth_astral_magic_astral_backstep"
-    }
-  ],
-  "skill_id": "arendeth_astral_magic",
-  "steps": [],
-  "steps_type": 0
+	"id": "arendeth_astral_magic_astral_backstep",
+	"name": "Astral Burn Stamina",
+	"requirements": {
+		"milestones": [],
+		"skill": 11
+	},
+	"rewards": [
+		{
+			"amplifier": "arendeth_astral_magic_astral_backstep"
+		},
+		{
+			"amplifier": "arendeth_astral_magic_Amplifier_Sidestep_2"
+		}
+	],
+	"skill_id": "arendeth_astral_magic",
+	"steps": [],
+	"steps_type": 0
 }

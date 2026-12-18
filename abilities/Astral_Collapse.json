@@ -26,7 +26,8 @@
 		"knockback": 1,
 		"magic_power_damage": 0.9,
 		"stacker_count": 1,
-		"stacker_target": "self"
+		"stacker_target": "self",
+		"pierce": 1
 	},
 	"effects_keys": {
 		"stacker": "arendeth_astral_astral_fatigue"

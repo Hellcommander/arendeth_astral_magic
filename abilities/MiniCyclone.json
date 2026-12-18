@@ -6,18 +6,21 @@
 		"health": 0,
 		"stamina": 5
 	},
-	"description": "Deal ::damage damage to target and everyone adjacent to the target.",
+	"description": "Deal ::damage physical damage to the target and adjacent creatures.",
 	"duration": 0.0,
 	"effects": {
 		"damage": [
 			4,
 			8
-		]
+		],
+		"aoe_range": 1,
+		"aoe_shape": 3,
+		"damage_type": "physical"
 	},
 	"id": "arendeth_astral_magic_MiniCyclone",
 	"image": 29,
 	"name": "MiniCyclone",
 	"range": 7,
 	"skill": "",
-	"target": "health"
+	"target": "aoe_target"
 }

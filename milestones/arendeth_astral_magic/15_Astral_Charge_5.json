@@ -1,16 +1,16 @@
 {
-  "id": "rendeth_astral_magic_Amplifier_Burn_Stamina_5",
-  "name": "Astral Burn Stamina",
-  "requirements": {
-    "milestones": [],
-    "skill": 15
-  },
-  "rewards": [
-    {
-      "amplifier": "arendeth_astral_magic_Amplifier_Burn_Stamina_5"
-    }
-  ],
-  "skill_id": "arendeth_astral_magic",
-  "steps": [],
-  "steps_type": 0
+	"id": "rendeth_astral_magic_Amplifier_Burn_Stamina_5",
+	"name": "Astral Charge 5",
+	"requirements": {
+		"milestones": [],
+		"skill": 15
+	},
+	"rewards": [
+		{
+			"amplifier": "arendeth_astral_magic_Amplifier_Charge_5"
+		}
+	],
+	"skill_id": "arendeth_astral_magic",
+	"steps": [],
+	"steps_type": 0
 }

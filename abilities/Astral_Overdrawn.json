@@ -10,7 +10,7 @@
 	"duration": 12.0,
 	"effects": {
 		"always_hit": 1,
-		"attack_speed": 0.0,
+		"attack_speed": 0.15,
 		"burn_stamina": 8,
 		"hit_chance": -1,
 		"increase_target_cooldown": 1,

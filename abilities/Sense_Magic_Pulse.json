@@ -1,0 +1,20 @@
+{
+	"animation": "25",
+	"cast_time": 0.0,
+	"cooldown": 0.0,
+	"cost": {
+		"health": 0,
+		"stamina": 0
+	},
+	"description": "Reveal creatures bearing the magic tag within ::range tiles, including Astral Wisps and elementals.",
+	"duration": 0.0,
+	"id": "arendeth_astral_magic_Sense_Magic_Pulse",
+	"image": 13,
+	"name": "Astral Perception Pulse",
+	"range": 20,
+	"skill": "arendeth_astral_magic",
+	"target": "self",
+	"effects_keys": {
+		"sense": "3"
+	}
+}

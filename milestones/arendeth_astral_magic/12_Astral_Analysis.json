@@ -1,16 +1,22 @@
 {
-  "id": "arendeth_astral_magic_astral_analysis",
-  "name": "Astral Analysis",
-  "requirements": {
-    "milestones": [],
-    "skill": 12
-  },
-  "rewards": [
-    {
-      "passive": "arendeth_astral_magic_astral_analysis"
-    }
-  ],
-  "skill_id": "arendeth_astral_magic",
-  "steps": [],
-  "steps_type": 0
+	"id": "arendeth_astral_magic_astral_analysis",
+	"name": "Astral Analysis",
+	"requirements": {
+		"milestones": [],
+		"skill": 12
+	},
+	"rewards": [
+		{
+			"passive": "arendeth_astral_magic_astral_analysis"
+		},
+		{
+			"passive": "arendeth_astral_magic_Astral_Perception"
+		},
+		{
+			"ability": "arendeth_astral_magic_Sense_Magic"
+		}
+	],
+	"skill_id": "arendeth_astral_magic",
+	"steps": [],
+	"steps_type": 0
 }

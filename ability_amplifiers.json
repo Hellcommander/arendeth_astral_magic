@@ -10,7 +10,7 @@
 				"value": 1
 			}
 		],
-		"description": "Each Astral Fatigue stack triggers a brief astral displacement, pulling you backward. The disturbance may collapse your fatigue entirely or intensify it if the astral shift destabilizes."
+		"description": "Step back one tile after casting."
 	},
 	{
 		"id": "arendeth_astral_magic_Challenger_1",
@@ -18,12 +18,6 @@
 		"type": "offensive",
 		"duration": 2.0,
 		"image": 1,
-		"effects": [
-			{
-				"effect": "burn_stamina",
-				"value": 1
-			}
-		],
 		"bonuses": [
 			{
 				"effect": "challenge",
@@ -31,6 +25,10 @@
 			},
 			{
 				"effect": "frostbite",
+				"value": 1
+			},
+			{
+				"effect": "burn_stamina",
 				"value": 1
 			}
 		],
@@ -42,12 +40,6 @@
 		"type": "offensive",
 		"duration": 6.0,
 		"image": 2,
-		"effects": [
-			{
-				"effect": "burn_stamina",
-				"value": 1
-			}
-		],
 		"bonuses": [
 			{
 				"effect": "challenge",
@@ -55,6 +47,10 @@
 			},
 			{
 				"effect": "frostbite",
+				"value": 1
+			},
+			{
+				"effect": "burn_stamina",
 				"value": 1
 			}
 		],
@@ -65,91 +61,93 @@
 		"name": "Astral Charge",
 		"type": "offensive",
 		"image": 3,
-		"effects": [
+		"duration": 0.0,
+		"description": "Channels astral force to charge one tile toward the target.",
+		"bonuses": [
 			{
 				"effect": "charge",
 				"value": 1
 			}
-		],
-		"duration": 0.0,
-		"description": "Channels astral force to charge one tile toward the target."
+		]
 	},
 	{
 		"id": "arendeth_astral_magic_Amplifier_Charge_5",
 		"name": "Astral Charge 5",
 		"type": "offensive",
 		"image": 4,
-		"effects": [
+		"duration": 0.0,
+		"description": "Charges forward up to five tiles toward the target using astral displacement.",
+		"bonuses": [
 			{
 				"effect": "charge",
 				"value": 5
 			}
-		],
-		"duration": 0.0,
-		"description": "Charges forward up to five tiles toward the target using astral displacement."
+		]
 	},
 	{
 		"id": "arendeth_astral_magic_Amplifier_Sidestep",
 		"name": "Astral Sidestep",
 		"type": "utility",
 		"image": 5,
-		"effects": [
+		"duration": 0.0,
+		"description": "Shifts position using astral displacement.",
+		"bonuses": [
 			{
 				"effect": "move_to_side",
 				"value": 1
 			}
-		],
-		"duration": 0.0,
-		"description": "Shifts position using astral displacement."
+		]
 	},
 	{
 		"id": "arendeth_astral_magic_Amplifier_Sidestep_2",
 		"name": "Astral Sidestep 2",
 		"type": "utility",
 		"image": 6,
-		"effects": [
+		"duration": 0.0,
+		"description": "Shifts position two tiles using astral displacement.",
+		"bonuses": [
 			{
 				"effect": "move_to_side",
 				"value": 2
 			}
-		],
-		"duration": 0.0,
-		"description": "Shifts position two tiles using astral displacement."
+		]
 	},
 	{
 		"id": "arendeth_astral_magic_Amplifier_Sidestep_3",
 		"name": "Astral Sidestep 3",
 		"type": "utility",
 		"image": 7,
-		"effects": [
+		"duration": 0.0,
+		"description": "Shifts position three tiles using astral displacement.",
+		"bonuses": [
 			{
 				"effect": "move_to_side",
 				"value": 3
 			}
-		],
-		"duration": 0.0,
-		"description": "Shifts position three tiles using astral displacement."
+		]
 	},
 	{
 		"id": "arendeth_astral_magic_Amplifier_Sidestep_4",
 		"name": "Astral Sidestep 4",
 		"type": "utility",
 		"image": 8,
-		"effects": [
+		"duration": 0.0,
+		"description": "Shifts position four tiles using astral displacement.",
+		"bonuses": [
 			{
 				"effect": "move_to_side",
 				"value": 4
 			}
-		],
-		"duration": 0.0,
-		"description": "Shifts position four tiles using astral displacement."
+		]
 	},
 	{
 		"id": "arendeth_astral_magic_Amplifier_Burning_Light",
 		"name": "Astral Burning Light",
 		"type": "offensive",
 		"image": 9,
-		"effects": [
+		"duration": 0.0,
+		"description": "Creates a small astral light on targets and adds a burning light effect to skills.",
+		"bonuses": [
 			{
 				"effect": "light_source",
 				"value": 1
@@ -158,37 +156,35 @@
 				"effect": "burning_light",
 				"value": 1
 			}
-		],
-		"duration": 0.0,
-		"description": "Creates a small astral light on targets and adds a burning light effect to skills."
+		]
 	},
 	{
 		"id": "arendeth_astral_magic_Amplifier_Burn_Stamina_5",
 		"name": "Astral Burn Stamina",
 		"type": "offensive",
 		"image": 10,
-		"effects": [
+		"duration": 0.0,
+		"description": "Burns 5 stamina through astral strain.",
+		"bonuses": [
 			{
 				"effect": "burn_stamina",
 				"value": 5
 			}
-		],
-		"duration": 0.0,
-		"description": "Burns 5 stamina through astral strain."
+		]
 	},
 	{
 		"id": "arendeth_astral_echo",
 		"name": "Astral Echo",
 		"type": "offensive",
 		"image": 11,
-		"effects": [
+		"duration": 0.0,
+		"description": "adds a 20% chance to repeat the ability with your second weapon",
+		"bonuses": [
 			{
 				"effect": "repeat_ability_second_weapon",
 				"value": 0.2
 			}
-		],
-		"duration": 0.0,
-		"description": "adds a 20% chance to repeat the ability with your second weapon"
+		]
 	},
 	{
 		"id": "arendeth_astral_magic_Frostbite_Convergence",
@@ -220,43 +216,32 @@
 		"name": "Frostburn Nova",
 		"type": "offensive",
 		"image": 13,
-		"effects": [
+		"duration": 3.0,
+		"description": "Expand the area, strengthen frostbite and add 3 damage per stack on the caster before converting half the damage to Frostburn stacks. Ignore allies.",
+		"bonuses": [
 			{
 				"effect": "aoe_range",
 				"value": 1
 			},
 			{
 				"effect": "turn_damage_to_stacks",
-				"value": "frostbite",
-				"secondary_value": 0.5
-			},
-			{
-				"effect": "turn_damage_to_stacks",
 				"value": "arendeth_astral_magic_frostburn",
 				"secondary_value": 0.5
 			},
 			{
-				"effect": "increase_effect_value",
+				"effect": "increase_effect",
 				"value": "frostbite",
 				"secondary_value": 0.25
 			},
 			{
-				"effect": "damage_per_stack",
-				"value": "frostbite",
-				"secondary_value": 2.0
-			},
-			{
-				"effect": "damage_per_stack",
-				"value": "arendeth_astral_magic_frostburn",
-				"secondary_value": 3.0
+				"effect": "damage_per_stacks",
+				"value": 3
 			},
 			{
 				"effect": "ignore_party",
 				"value": 1
 			}
-		],
-		"duration": 3.0,
-		"description": "Converts damage into frostbite and frostburn stacks, then detonates them for bonus damage. Expands the spell's area and intensifies frostbite. Allies are unaffected."
+		]
 	},
 	{
 		"id": "Astral_AoE_Expansion",
@@ -267,14 +252,11 @@
 			{
 				"effect": "aoe_range",
 				"value": 1
-			},
-			{
-				"effect": "range",
-				"value": -1
 			}
 		],
 		"description": "You distort astral geometry, expanding the area of your next spell while shortening its casting reach. The widened impact zone overwhelms nearby foes but forces you to channel the spell from closer range.",
-		"duration": 1.0
+		"duration": 1.0,
+		"range": -1
 	},
 	{
 		"id": "Astral_Clarity_Surge",
@@ -282,14 +264,6 @@
 		"type": "utility",
 		"image": 15,
 		"bonuses": [
-			{
-				"effect": "cast_time",
-				"value": -0.6
-			},
-			{
-				"effect": "cooldown",
-				"value": -5.0
-			},
 			{
 				"effect": "reduce_random_cooldown",
 				"value": 1
@@ -305,7 +279,9 @@
 		],
 		"description": "You fracture astral flow to accelerate your casting rhythm, unleashing your next spell with greatly reduced cast time and cooldown. The surge restores a random ability's cooldown, converts a portion of your damage into life, and empowers distant attacks through astral resonance.",
 		"range": 3.0,
-		"duration": 1.0
+		"duration": 1.0,
+		"cast_time": -0.6,
+		"cooldown": -5.0
 	},
 	{
 		"id": "Astral_Overdrawn",
@@ -346,23 +322,13 @@
 		"image": 17,
 		"bonuses": [
 			{
-				"effect": "cast_time",
-				"value": -0.7
-			},
-			{
-				"effect": "cooldown",
-				"value": -3.0
-			},
-			{
-				"effect": "duration",
-				"value": 4.0
-			},
-			{
 				"effect": "reduce_random_cooldown",
 				"value": 1
 			}
 		],
 		"description": "You fracture astral flow to accelerate your casting rhythm, nearly instantaneously unleashing your next spell while sharply reducing its cooldown and extending its duration. The surge restores one random ability cooldown, making this Amplifier ideal for regaining tempo in critical moments.",
-		"duration": 1.0
+		"duration": 4.0,
+		"cast_time": -0.7,
+		"cooldown": -3.0
 	}
 ]
