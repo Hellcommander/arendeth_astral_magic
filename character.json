@@ -420,5 +420,22 @@
 				"no_fatigue"
 			]
 		}
+	],
+	"production_actions": [
+		{
+			"animation": "",
+			"askey": -1,
+			"description": "Prepare a finished armor piece at an Alchemy Table for an Astral-Bound Armor recipe. This consumes the piece.",
+			"equipment": false,
+			"id": "arendeth_astral_magic_prepare_armor_for_binding",
+			"image": 41,
+			"key": "",
+			"name": "Prepare Armor for Binding",
+			"required_tool": 15,
+			"sound": "",
+			"time_statistic_multiplier": 0,
+			"time_statistic_scale": 0,
+			"time_weight_scale": 0
+		}
 	]
 }

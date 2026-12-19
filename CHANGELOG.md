@@ -2,6 +2,9 @@
 
 ## Unreleased (2026-11-14)
 
+### Fixed (2026-12-19)
+- All five Astral-Bound armor recipes now use prepared components made one-for-one from finished armor at the Alchemy Table. Recipe unlocks, outputs, and the Crystalized Astral Wisp requirement are unchanged. Old pieces without the action must be replaced with newly generated armor.
+
 ### Fixed (2026-12-05, found by a scan of effect names against the 0.10.7 game; not yet tested in game)
 - The four Astral Sidestep amplifiers now shift you sideways (move_to_side, the game's own key; move_side did nothing).
 

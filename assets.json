@@ -44,18 +44,18 @@
 			{
 				"name": "glyph32",
 				"tiles": [
-					16,
-					4
+					64,
+					43
 				],
-				"file": "assets/glyphs.png"
+				"file": "assets/armor_binding_glyphs.png"
 			},
 			{
 				"name": "items",
 				"tiles": [
-					16,
-					1
+					64,
+					20
 				],
-				"file": "assets/items.png"
+				"file": "assets/armor_binding_items.png"
 			}
 		]
 	},

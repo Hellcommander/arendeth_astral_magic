@@ -1,0 +1,33 @@
+{
+	"components": [
+		"glyph",
+		"item",
+		"name",
+		"position_2d",
+		"value",
+		"weight"
+	],
+	"id": "arendeth_astral_magic_Prepared_Scale_Legs",
+	"description": "A finished Scale Legs prepared at an Alchemy Table. Used to bind an animated suit of armor.",
+	"name": "Prepared Scale Legs",
+	"glyph": {
+		"frames": [
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 0,
+				"index": 558
+			}
+		],
+		"random_frame_start": false
+	},
+	"item": {
+		"image": 588,
+		"type": 16
+	},
+	"value": 0,
+	"weight": 3.0
+}

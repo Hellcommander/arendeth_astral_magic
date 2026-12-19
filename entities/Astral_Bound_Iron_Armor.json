@@ -19,15 +19,15 @@
 		"resources": [
 			{
 				"amount": 1,
-				"id": "166"
+				"id": "arendeth_astral_magic_Prepared_Iron_Torso"
 			},
 			{
 				"amount": 1,
-				"id": "169"
+				"id": "arendeth_astral_magic_Prepared_Iron_Head"
 			},
 			{
 				"amount": 1,
-				"id": "439"
+				"id": "arendeth_astral_magic_Prepared_Iron_Legs"
 			},
 			{
 				"amount": 1,
@@ -39,7 +39,7 @@
 			15
 		]
 	},
-	"description": "a Breastplate, a Helmet and Greaves, strapped together around a Crystalized Astral Wisp. Used to awaken an Animated Armor for your settlement.",
+	"description": "At an Alchemy Table, use Prepare Armor for Binding on a finished Breastplate, Helmet, and Greaves. Combine the prepared pieces and a Crystalized Astral Wisp to awaken Animated Armor for your settlement.",
 	"glyph": {
 		"frames": [
 			{

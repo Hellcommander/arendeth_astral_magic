@@ -1,0 +1,33 @@
+{
+	"components": [
+		"glyph",
+		"item",
+		"name",
+		"position_2d",
+		"value",
+		"weight"
+	],
+	"id": "arendeth_astral_magic_Prepared_Noble_Torso",
+	"description": "A finished Noble Armor prepared at an Alchemy Table. Used to bind an animated suit of armor.",
+	"name": "Prepared Noble Armor",
+	"glyph": {
+		"frames": [
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 0,
+				"index": 712
+			}
+		],
+		"random_frame_start": false
+	},
+	"item": {
+		"image": 601,
+		"type": 16
+	},
+	"value": 0,
+	"weight": 11.0
+}

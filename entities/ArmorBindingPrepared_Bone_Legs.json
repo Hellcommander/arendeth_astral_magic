@@ -1,0 +1,33 @@
+{
+	"components": [
+		"glyph",
+		"item",
+		"name",
+		"position_2d",
+		"value",
+		"weight"
+	],
+	"id": "arendeth_astral_magic_Prepared_Bone_Legs",
+	"description": "A finished Bone Greaves prepared at an Alchemy Table. Used to bind an animated suit of armor.",
+	"name": "Prepared Bone Greaves",
+	"glyph": {
+		"frames": [
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 0,
+				"index": 685
+			}
+		],
+		"random_frame_start": false
+	},
+	"item": {
+		"image": 613,
+		"type": 16
+	},
+	"value": 0,
+	"weight": 2.0
+}

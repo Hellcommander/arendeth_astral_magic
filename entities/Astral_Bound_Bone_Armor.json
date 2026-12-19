@@ -19,15 +19,15 @@
 		"resources": [
 			{
 				"amount": 1,
-				"id": "core_2_Bone_Armor"
+				"id": "arendeth_astral_magic_Prepared_Bone_Torso"
 			},
 			{
 				"amount": 1,
-				"id": "core_2_Bone_Helmet"
+				"id": "arendeth_astral_magic_Prepared_Bone_Head"
 			},
 			{
 				"amount": 1,
-				"id": "2362"
+				"id": "arendeth_astral_magic_Prepared_Bone_Legs"
 			},
 			{
 				"amount": 1,
@@ -39,7 +39,7 @@
 			15
 		]
 	},
-	"description": "Bone Armor, a Bone Helmet and Bone Greaves, strapped together around a Crystalized Astral Wisp. Used to awaken an Animated Armor for your settlement.",
+	"description": "At an Alchemy Table, use Prepare Armor for Binding on a finished Bone Armor, Bone Helmet, and Bone Greaves. Combine the prepared pieces and a Crystalized Astral Wisp to awaken Animated Armor for your settlement.",
 	"glyph": {
 		"frames": [
 			{

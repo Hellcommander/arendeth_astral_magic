@@ -1,0 +1,33 @@
+{
+	"components": [
+		"glyph",
+		"item",
+		"name",
+		"position_2d",
+		"value",
+		"weight"
+	],
+	"id": "arendeth_astral_magic_Prepared_Noble_Legs",
+	"description": "A finished Plate Greaves prepared at an Alchemy Table. Used to bind an animated suit of armor.",
+	"name": "Prepared Plate Greaves",
+	"glyph": {
+		"frames": [
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 0,
+				"index": 628
+			}
+		],
+		"random_frame_start": false
+	},
+	"item": {
+		"image": 176,
+		"type": 16
+	},
+	"value": 0,
+	"weight": 4.0
+}

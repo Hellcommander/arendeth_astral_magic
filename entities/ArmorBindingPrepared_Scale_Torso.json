@@ -1,0 +1,33 @@
+{
+	"components": [
+		"glyph",
+		"item",
+		"name",
+		"position_2d",
+		"value",
+		"weight"
+	],
+	"id": "arendeth_astral_magic_Prepared_Scale_Torso",
+	"description": "A finished Scale Armor prepared at an Alchemy Table. Used to bind an animated suit of armor.",
+	"name": "Prepared Scale Armor",
+	"glyph": {
+		"frames": [
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 0,
+				"index": 524
+			}
+		],
+		"random_frame_start": false
+	},
+	"item": {
+		"image": 571,
+		"type": 16
+	},
+	"value": 0,
+	"weight": 5.0
+}
