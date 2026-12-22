@@ -1,0 +1,98 @@
+{
+    "id": "arendeth_astral_magic_wandering_trainer",
+    "name": "Astral Field Studies",
+    "category": "wilderness",
+    "flavor": "A traveling Astral Adept is offering Astral Magic instruction in this region. A Astral Outfitter has brought gear and supplies for students.",
+    "icon": 0,
+    "small_icon": 0,
+    "rarity": "uncommon",
+    "trigger": {
+        "base_probability": 0.04
+    },
+    "duration": {
+        "type": "temporary",
+        "days": [
+            15,
+            30
+        ]
+    },
+    "max_per_region": 1,
+    "restrict_biomes": [
+        "low_mountain",
+        "high_mountain"
+    ],
+    "effects": [
+        {
+            "type": "roaming_spawn",
+            "entity": "arendeth_astral_magic_event_trainer",
+            "amount": [
+                1,
+                1
+            ],
+            "spawn_behaviors": []
+        },
+        {
+            "type": "roaming_spawn",
+            "entity": "arendeth_astral_magic_event_merchant",
+            "amount": [
+                1,
+                1
+            ],
+            "spawn_behaviors": [],
+            "trade_list": [
+                {
+                    "id": "347",
+                    "amount": 2
+                },
+                {
+                    "id": "803",
+                    "amount": 2
+                },
+                {
+                    "id": "346",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_astral_magic_training_primer",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_astral_magic_practice_kit",
+                    "amount": 2
+                },
+                {
+                    "id": "2090",
+                    "amount": 3
+                },
+                {
+                    "id": "828",
+                    "amount": 2
+                },
+                {
+                    "id": "384",
+                    "amount": 1
+                },
+                {
+                    "id": "183",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_astral_magic_Astral_Bound_Iron_Armor",
+                    "amount": 1
+                },
+                {
+                    "id": "166",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_astral_magic_book_of_astral_magic",
+                    "amount": 1
+                }
+            ]
+        }
+    ],
+    "history_events": {
+        "begin": "A traveling Astral Adept has arrived to teach astral patterns and shifting energies.",
+        "end": "The traveling Astral Adept has moved on The traveling merchant has also moved on."
+    }
+}
