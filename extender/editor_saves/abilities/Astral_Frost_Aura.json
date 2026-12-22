@@ -1,0 +1,23 @@
+{
+	"animation": "arendeth_astral_magic_astral_frost_aura_fx",
+	"cast_time": 0.0,
+	"cooldown": 0.0,
+	"cost": {
+		"health": 0,
+		"stamina": 0
+	},
+	"description": "Chill nearby enemies. The caster leaves an Astral Wisp on moving.",
+	"duration": 1.0,
+	"effects": {
+		"aoe_range": 1,
+		"aoe_shape": 1,
+		"frostbite": 1,
+		"ignore_party": 1
+	},
+	"id": "arendeth_astral_magic_Astral_Frost_Aura",
+	"image": 6,
+	"name": "Astral Frost Aura",
+	"range": 0,
+	"skill": "arendeth_astral_magic",
+	"target": "aoe_self"
+}

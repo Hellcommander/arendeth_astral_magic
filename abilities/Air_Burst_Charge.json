@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 3
 	},
-	"description": "Channels a compressed burst of charged air toward a distant target, striking it with chained lightning impacts",
+	"description": "Channels a compressed burst of charged air toward a distant target, striking it with chained lightning impacts\n\nLightning Cast - One stack casts Lightning immediately. This trigger has no timed stacking bonus.",
 	"duration": 1.0,
 	"effects": {
 		"damage": [

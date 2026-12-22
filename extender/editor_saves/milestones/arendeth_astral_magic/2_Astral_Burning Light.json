@@ -1,0 +1,16 @@
+{
+  "id": "arendeth_astral_magic_Amplifier_Burning_Light",
+  "name": "Astral Burning Light",
+  "requirements": {
+    "milestones": [],
+    "skill": 2
+  },
+  "rewards": [
+    {
+      "amplifier": "arendeth_astral_magic_Amplifier_Burning_Light"
+    }
+  ],
+  "skill_id": "arendeth_astral_magic",
+  "steps": [],
+  "steps_type": 0
+}

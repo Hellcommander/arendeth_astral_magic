@@ -1,0 +1,19 @@
+{
+	"id": "arendeth_astral_magic_frost_charge",
+	"name": "Astral Charge",
+	"requirements": {
+		"milestones": [],
+		"skill": 40
+	},
+	"rewards": [
+		{
+			"ability": "arendeth_astral_magic_frost_charge"
+		},
+		{
+			"amplifier": "arendeth_astral_magic_Amplifier_Sidestep_4"
+		}
+	],
+	"skill_id": "arendeth_astral_magic",
+	"steps": [],
+	"steps_type": 0
+}

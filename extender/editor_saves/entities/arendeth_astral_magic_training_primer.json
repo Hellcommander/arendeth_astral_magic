@@ -1,0 +1,65 @@
+{
+	"components": [
+		"craftable",
+		"glyph",
+		"item",
+		"minimap_pixel",
+		"name",
+		"position_2d",
+		"stackable",
+		"usable",
+		"value",
+		"weight"
+	],
+	"glyph": {
+		"frames": [
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 0,
+				"index": 17
+			}
+		],
+		"random_frame_start": false
+	},
+	"item": {
+		"image": 0,
+		"type": 17
+	},
+	"minimap_pixel": [
+		179,
+		178,
+		176
+	],
+	"weight": 0.2,
+	"id": "arendeth_astral_magic_training_primer",
+	"name": "Astral Primer",
+	"value": 20,
+	"craftable": {
+		"backgrounds": [],
+		"biomes": [],
+		"magic_slots": 0,
+		"resources": [
+			{
+				"id": "2090",
+				"amount": 1
+			},
+			{
+				"id": "828",
+				"amount": 1
+			}
+		],
+		"time": 5,
+		"tools": [],
+		"cooldown": 432000
+	},
+	"usable": {
+		"ability": "",
+		"recipe": "",
+		"skill_p": "arendeth_astral_magic"
+	},
+	"description": "Study this primer to raise your Astral Magic skill potential. Craft it at Adventuring 1, before you need a trainer."
+}

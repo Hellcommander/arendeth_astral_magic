@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 0
 	},
-	"description": "A brief astral pulse of frost that lashes out at anything in reach, adding a frostburn stack that deepens the target's astral cold.",
+	"description": "A brief astral pulse of frost that lashes out at anything in reach, adding a frostburn stack that deepens the target's astral cold.\n\nFrostburn - Each stack gives 1 Frostbite and +10% Frostbite strength. Includes the party exclusion effect. Stacks up to 20. Lasts 8 turns and refreshes when reapplied.",
 	"duration": 2.0,
 	"effects": {
 		"damage": [

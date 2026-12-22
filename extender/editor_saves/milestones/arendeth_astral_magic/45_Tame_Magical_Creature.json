@@ -1,0 +1,16 @@
+{
+	"id": "arendeth_tame_magic",
+	"name": "Astral Command Nexus",
+	"requirements": {
+		"milestones": [],
+		"skill": 45
+	},
+	"rewards": [
+		{
+			"passive": "arendeth_astral_magic_Astral_Command_Nexus"
+		}
+	],
+	"skill_id": "arendeth_astral_magic",
+	"steps": [],
+	"steps_type": 0
+}

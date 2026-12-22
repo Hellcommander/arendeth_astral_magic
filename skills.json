@@ -3,7 +3,7 @@
 		"id": "arendeth_astral_magic",
 		"name": "Astral Magic",
 		"image": 0,
-		"description": "Astral Magic bends the boundary between mind and matter, weaving frost-laden force into constructs, chains, and corruptive tethers.",
+		"description": "Astral Magic bends the boundary between mind and matter, weaving frost-laden force into constructs, chains, and corruptive tethers.\n\nCraft Astral Primer at Adventuring 1 to raise your potential. Craft Astral Practice Kit at Adventuring 2 to perform a skill drill.",
 		"combat_skill": true,
 		"exp_sources": [
 			{

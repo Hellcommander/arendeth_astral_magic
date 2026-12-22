@@ -6,7 +6,7 @@
 		"health": 1,
 		"stamina": 4
 	},
-	"description": "You surround yourself with an astral windstorm that deflects incoming attacks while slowing your strikes.\nThe barrier emits a chilling aura that applies frostbite, and each time you cast this you add stacks of astral fatigue stacks to you.\nIf your stacks grow too high, the astral surge backfires, inflicting Astral Overdrawn's debuffs on you.",
+	"description": "You surround yourself with an astral windstorm that deflects incoming attacks while slowing your strikes.\nThe barrier emits a chilling aura that applies frostbite, and each time you cast this you add stacks of astral fatigue stacks to you.\nIf your stacks grow too high, the astral surge backfires, inflicting Astral Overdrawn's debuffs on you.\n\nAstral Fatigue - Each stack gives 0.01 turns longer per attack. Stacks up to 15. Lasts 10 turns and refreshes when reapplied. Reaching 15 stacks triggers Astral Overdrawn.",
 	"duration": 6.0,
 	"effects": {
 		"attack_speed": 0.25,

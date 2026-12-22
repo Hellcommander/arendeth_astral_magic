@@ -1,0 +1,17 @@
+{
+	"id": "arendeth_astral_magic_Astral_Perception",
+	"innate": true,
+	"name": "Astral Perception",
+	"requirements": {},
+	"rewards": [
+		{
+			"passive": "arendeth_astral_magic_Astral_Perception"
+		},
+		{
+			"ability": "arendeth_astral_magic_Sense_Magic"
+		}
+	],
+	"skill_id": "",
+	"steps": [],
+	"steps_type": 0
+}

@@ -1,0 +1,16 @@
+{
+	"id": "arendeth_astral_magic_astral_rupture",
+	"name": "Astral Rupture",
+	"requirements": {
+		"milestones": [],
+		"skill": 47
+	},
+	"rewards": [
+		{
+			"passive": "arendeth_astral_magic_astral_rupture"
+		}
+	],
+	"skill_id": "arendeth_astral_magic",
+	"steps": [],
+	"steps_type": 0
+}

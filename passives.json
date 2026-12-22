@@ -184,8 +184,7 @@
 		"image": 9,
 		"effects": [
 			{
-				"effect": "see_stamina",
-				"value": 1
+				"effect": "see_stamina"
 			},
 			{
 				"effect": "increase_effect_value",
@@ -257,14 +256,8 @@
 		"restrict_tags": [
 			"Shatterfrost_Spark"
 		],
-		"effects": [
-			{
-				"effect": "magic_power_per_entity",
-				"value": "arendeth_astral_magic_Astral_Wisp_Rupture_Spark",
-				"secondary_value": 10
-			}
-		],
-		"description": "Each Shatterfrost Spark adds to your Magic Power."
+		"effects": [],
+		"description": "Each Shatterfrost Spark adds to your Magic Power.\n\nWith MagicScaling active, gain +10 Magic Power for each matching active summon in the current area."
 	},
 	{
 		"id": "arendeth_astral_magic_Astral_Perception",

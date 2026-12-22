@@ -1,0 +1,16 @@
+{
+  "id": "arendeth_astral_magic_astral_resonance",
+  "name": "Astral Resonance",
+  "requirements": {
+    "milestones": [],
+    "skill": 41
+  },
+  "rewards": [
+    {
+      "passive": "arendeth_astral_magic_astral_resonance"
+    }
+  ],
+  "skill_id": "arendeth_astral_magic",
+  "steps": [],
+  "steps_type": 0
+}

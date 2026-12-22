@@ -1,0 +1,16 @@
+{
+  "id": "arendeth_astral_magic_astral_acuity",
+  "name": "Astral Acuity",
+  "requirements": {
+    "milestones": [],
+    "skill": 15
+  },
+  "rewards": [
+    {
+      "passive": "arendeth_astral_magic_astral_acuity"
+    }
+  ],
+  "skill_id": "arendeth_astral_magic",
+  "steps": [],
+  "steps_type": 0
+}

@@ -207,7 +207,7 @@
 				"secondary_value": 0.25
 			}
 		],
-		"description": "Astral frost converges into a volatile surge, expanding your spell's area while converting a portion of damage into frostbite stacks. Frostbite intensifies, amplifying astral chill interactions.",
+		"description": "Astral frost converges into a volatile surge, expanding your spell's area while converting a portion of damage into frostbite stacks. Frostbite intensifies, amplifying astral chill interactions.\n\nFrostburn - Each stack gives 1 Frostbite and +10% Frostbite strength. Includes the party exclusion effect. Stacks up to 20. Lasts 8 turns and refreshes when reapplied.",
 		"duration": 3.0,
 		"range": 4
 	},
@@ -217,7 +217,7 @@
 		"type": "offensive",
 		"image": 13,
 		"duration": 3.0,
-		"description": "Expand the area, strengthen frostbite and add 3 damage per stack on the caster before converting half the damage to Frostburn stacks. Ignore allies.",
+		"description": "Expand the area, strengthen frostbite and add 3 damage per stack on the caster before converting half the damage to Frostburn stacks. Ignore allies.\n\nFrostburn - Each stack gives 1 Frostbite and +10% Frostbite strength. Includes the party exclusion effect. Stacks up to 20. Lasts 8 turns and refreshes when reapplied.",
 		"bonuses": [
 			{
 				"effect": "aoe_range",
@@ -311,7 +311,7 @@
 				"secondary_value": 10
 			}
 		],
-		"description": "You force unstable astral power through your channels, causing your next spell to strike twice and inflicting heavy Overdrawn strain on yourself. Any effects applied by that spell collapse instantly when you cast another ability, and the surge sharply increases the spell's cooldown before burning out.",
+		"description": "You force unstable astral power through your channels, causing your next spell to strike twice and inflicting heavy Overdrawn strain on yourself. Any effects applied by that spell collapse instantly when you cast another ability, and the surge sharply increases the spell's cooldown before burning out.\n\nAstral Fatigue - Each stack gives 0.01 turns longer per attack. Stacks up to 15. Lasts 10 turns and refreshes when reapplied. Reaching 15 stacks triggers Astral Overdrawn.",
 		"range": 8.0,
 		"duration": 1.0
 	},

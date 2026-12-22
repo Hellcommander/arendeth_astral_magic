@@ -1,0 +1,41 @@
+{
+	"animation": "arendeth_astral_magic_astral_collapse_fx",
+	"cast_time": 0.0,
+	"cooldown": 0.0,
+	"cost": {
+		"health": 0,
+		"stamina": 0
+	},
+	"description": "You unleash a devastating astral frost blast in a wide cone up to 8 tiles away, dealing ::damage ::damage_type damage with powerful astral force.\nThe surge pierces all targets, inflicts frostbite, burns 35 stamina, knocks enemies back, and immobilizes those caught in the blast.\nEach cast builds Astral Fatigue stacks, increasing this spell's damage by 3 per stack, but overuse triggers severe astral backlash.\nThis spell ignores party members and cannot be dodged.\n\nAstral Fatigue - Each stack gives 0.01 turns longer per attack. Stacks up to 15. Lasts 10 turns and refreshes when reapplied. Reaching 15 stacks triggers Astral Overdrawn.",
+	"duration": 2.0,
+	"effects": {
+		"always_hit": 1,
+		"aoe_range": 1,
+		"aoe_shape": 2,
+		"burn_stamina": 35,
+		"damage": [
+			10,
+			20
+		],
+		"damage_per_stacks": 3,
+		"damage_type": "frost",
+		"damage_weapon": 0.9,
+		"frostbite": 1,
+		"ignore_party": 1,
+		"immobilize": 1,
+		"knockback": 1,
+		"magic_power_damage": 0.9,
+		"stacker_count": 1,
+		"stacker_target": "self",
+		"pierce": 1
+	},
+	"effects_keys": {
+		"stacker": "arendeth_astral_astral_fatigue"
+	},
+	"id": "arendeth_astral_magic_Echo_Astral_Collapse",
+	"image": 3,
+	"name": "Astral Collapse Echo",
+	"range": 8,
+	"skill": "arendeth_astral_magic",
+	"target": "cone"
+}

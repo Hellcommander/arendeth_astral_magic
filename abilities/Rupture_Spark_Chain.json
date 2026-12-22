@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 0
 	},
-	"description": "A Shatterfrost Spark launches itself toward a distant target in a violent astral rush, chaining between nearby foes as unstable frost energy erupts on impact. Each strike deals light frost damage, can critically hit, and applies Frosty Trigger stacks that scale into frostburn through party ignoring astral rupture. The spark rebounds instantly after the burst, burning away as its unstable energy collapses.",
+	"description": "A Shatterfrost Spark launches itself toward a distant target in a violent astral rush, chaining between nearby foes as unstable frost energy erupts on impact. Each strike deals light frost damage, can critically hit, and applies Frosty Trigger stacks that scale into frostburn through party ignoring astral rupture. The spark rebounds instantly after the burst, burning away as its unstable energy collapses.\n\nFrosty Trigger Cast - One stack casts Frosty Trigger immediately. This trigger has no timed stacking bonus.",
 	"duration": 1.0,
 	"effects": {
 		"ability_can_crit": 1,

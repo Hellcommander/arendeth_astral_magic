@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 5
 	},
-	"description": "You release a burst of burning light that deals ::damage ::damage_type damage in a small circular area.\nThe flash forces each affected enemy to sidestep and strikes each enemy hit with Burning Light Trigger (12 burn stamina, burning light).\nThe surge summons Astral Wisps that echo your magic, up to a maximum of twelve.\nThis spell ignores party members.",
+	"description": "You release a burst of burning light that deals ::damage ::damage_type damage in a small circular area.\nThe flash forces each affected enemy to sidestep and strikes each enemy hit with Burning Light Trigger (12 burn stamina, burning light).\nThe surge summons Astral Wisps that echo your magic, up to a maximum of twelve.\nThis spell ignores party members.\n\nBurning Light Trigger Cast - One stack casts Stamina Burning Light Trigger immediately. This trigger has no timed stacking bonus.",
 	"duration": 7.0,
 	"effects": {
 		"aoe_range": 3,

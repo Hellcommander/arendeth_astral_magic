@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 0
 	},
-	"description": "The Shatterfrost Spark unleashes a volatile frost burst that chains between up to five targets, ignoring party alignment and piercing through each foe. Every hit applies Frosty Trigger, dealing ::damage damage scaled by .4 magic power and 0.4 weapon damage. The impact knocks targets back 2 tiles, dealing collision damage, then pulls them 2 tile toward the spark as unstable astral frost collapses inward.",
+	"description": "The Shatterfrost Spark unleashes a volatile frost burst that chains between up to five targets, ignoring party alignment and piercing through each foe. Every hit applies Frosty Trigger, dealing ::damage damage scaled by .4 magic power and 0.4 weapon damage. The impact knocks targets back 2 tiles, dealing collision damage, then pulls them 2 tile toward the spark as unstable astral frost collapses inward.\n\nFrosty Trigger Cast - One stack casts Frosty Trigger immediately. This trigger has no timed stacking bonus.",
 	"duration": 0.0,
 	"effects": {
 		"chain": 5,

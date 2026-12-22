@@ -22,7 +22,7 @@
 	"range": 0,
 	"skill": "arendeth_astral_magic",
 	"target": "actor",
-	"description": "A frost pulse that deals ::damage ::damage_type damage, scaling with weapon and Magic Power. Each creature it hits calls a Shatterfrost Surge, tearing a frost spark out of the astral.",
+	"description": "A frost pulse that deals ::damage ::damage_type damage, scaling with weapon and Magic Power. Each creature it hits calls a Shatterfrost Surge, tearing a frost spark out of the astral.\n\nShatterfrost Surge Cast - One stack casts Shatterfrost Surge immediately. This trigger has no timed stacking bonus.",
 	"animation": "arendeth_astral_magic_rupture_spark_trigger_fx",
 	"effects_keys": {
 		"stacker": "arendeth_astral_magic_shatterfrost_surge_cast"

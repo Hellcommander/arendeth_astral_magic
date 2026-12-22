@@ -14,7 +14,7 @@
 		"max_stacks_cast_unlock": false,
 		"duration": 10,
 		"apply_caster": true,
-		"description": "Overuse of astral channels slows your attacks by 0.01 turn per stack, up to 15. At 15 stacks it erupts as Astral Overdrawn. Lasts 10 turns if not refreshed."
+		"description": "Each stack gives 0.01 turns longer per attack. Stacks up to 15. Lasts 10 turns and refreshes when reapplied. Reaching 15 stacks triggers Astral Overdrawn."
 	},
 	{
 		"id": "arendeth_astral_magic_frostburn",
@@ -38,7 +38,7 @@
 		"max_stacks": 20,
 		"duration": 8,
 		"apply_caster": false,
-		"description": "The cold of the astral gets harsher the more it stacks up, to a maximum of 20 stacks."
+		"description": "Each stack gives 1 Frostbite and +10% Frostbite strength. Includes the party exclusion effect. Stacks up to 20. Lasts 8 turns and refreshes when reapplied."
 	},
 	{
 		"id": "arendeth_astral_magic_astral_wisp_rupture_sparks_stacks",
@@ -48,7 +48,7 @@
 		"max_stacks": 30,
 		"duration": 3,
 		"apply_caster": false,
-		"description": "Each stack summons one Rupture Spark, up to 30."
+		"description": "Tracks how many Rupture Sparks can be summoned. Each stack represents one spark. Stacks up to 30. Lasts 3 turns and refreshes when reapplied."
 	},
 	{
 		"id": "arendeth_astral_magic_Frosty_Trigger_Stacker",
@@ -67,7 +67,7 @@
 		"max_stacks": 9999,
 		"duration": 0,
 		"apply_caster": false,
-		"description": "A volatile astral chill that marks the target with a trace of frost, causing each pulse of astral damage to deepen the frostburn within them."
+		"description": "Feeds Frostburn onto the target and carries the party exclusion effect. Stacks up to 9999. Applies its effect without a timed duration."
 	},
 	{
 		"id": "arendeth_corruption",
@@ -84,7 +84,7 @@
 		"max_stacks_cast_unlock": false,
 		"duration": 10,
 		"apply_caster": false,
-		"description": "Corruption builds up over time, weakening the target."
+		"description": "Each stack gives -1 Willpower. Stacks up to 5. Lasts 10 turns and refreshes when reapplied. Reaching 5 stacks triggers Corruption Burst."
 	},
 	{
 		"id": "arendeth_astral_magic_frosty_trigger_cast",
@@ -95,7 +95,7 @@
 		"on_max_stacks_cast": "arendeth_astral_magic_Frosty_Trigger",
 		"max_stacks_cast_unlock": false,
 		"apply_caster": false,
-		"description": "Each creature hit gets a Frosty Trigger cast at it, deepening its frostburn."
+		"description": "One stack casts Frosty Trigger immediately. This trigger has no timed stacking bonus."
 	},
 	{
 		"id": "arendeth_astral_magic_shatterfrost_surge_cast",
@@ -106,7 +106,7 @@
 		"on_max_stacks_cast": "arendeth_astral_magic_Shatterfrost_Surge",
 		"max_stacks_cast_unlock": false,
 		"apply_caster": false,
-		"description": "Each creature hit calls a Shatterfrost Surge at it."
+		"description": "One stack casts Shatterfrost Surge immediately. This trigger has no timed stacking bonus."
 	},
 	{
 		"id": "arendeth_astral_magic_stamina_burning_light_cast",
@@ -117,7 +117,7 @@
 		"on_max_stacks_cast": "arendeth_astral_magic_Stamina_Burning_Light_Trigger",
 		"max_stacks_cast_unlock": false,
 		"apply_caster": false,
-		"description": "Each creature hit gets a Stamina Burning Light Trigger cast at it."
+		"description": "One stack casts Stamina Burning Light Trigger immediately. This trigger has no timed stacking bonus."
 	},
 	{
 		"id": "arendeth_astral_magic_lightning_cast",
@@ -128,6 +128,6 @@
 		"on_max_stacks_cast": "core_2_Lightning_2",
 		"max_stacks_cast_unlock": false,
 		"apply_caster": false,
-		"description": "Each creature hit gets a Lightning cast at it."
+		"description": "One stack casts Lightning immediately. This trigger has no timed stacking bonus."
 	}
 ]

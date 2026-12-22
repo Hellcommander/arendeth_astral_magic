@@ -1,0 +1,29 @@
+{
+	"animation": "arendeth_astral_magic_LightningAirBurst",
+	"cast_time": 0.5,
+	"cooldown": 8.0,
+	"cost": {
+		"health": 0,
+		"stamina": 3
+	},
+	"description": "Channels a compressed burst of charged air toward a distant target, striking it with chained lightning impacts\n\nLightning Cast - One stack casts Lightning immediately. This trigger has no timed stacking bonus.",
+	"duration": 1.0,
+	"effects": {
+		"damage": [
+			1,
+			12
+		],
+		"damage_type": "electricity",
+		"magic_power_damage": 1.0,
+		"vulnerable": 1
+	},
+	"id": "arendeth_astral_magic_Air_Burst_Charge",
+	"image": 27,
+	"name": "Storm Burst Charge",
+	"range": 6,
+	"skill": "",
+	"target": "health",
+	"effects_keys": {
+		"stacker": "arendeth_astral_magic_lightning_cast"
+	}
+}

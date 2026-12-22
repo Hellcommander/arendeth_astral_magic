@@ -1,0 +1,21 @@
+{
+	"animation": "arendeth_astral_magic_astral_discharge_fx",
+	"cast_time": 1.0,
+	"cooldown": 120.0,
+	"cost": {
+		"health": 1,
+		"stamina": 6
+	},
+	"description": "Chill yourself and shift sideways. With Astral Perception, also reveal nearby magical creatures. Fatigue fades after 10 turns without refreshing it. At 15 stacks you become Overdrawn.",
+	"duration": 5.0,
+	"effects": {
+		"frostbite": 1,
+		"move_to_side": 2
+	},
+	"id": "arendeth_astral_magic_Astral_Discharge",
+	"image": 5,
+	"name": "Astral Discharge",
+	"range": 0,
+	"skill": "arendeth_astral_magic",
+	"target": "self"
+}

@@ -14,7 +14,7 @@
 	"range": 0,
 	"skill": "arendeth_astral_magic",
 	"target": "actor",
-	"description": "Summon up to 15 empowered Rupture Sparks for 2 turns per surge. A pulse can produce at most 10 surges.",
+	"description": "Summon up to 15 empowered Rupture Sparks for 2 turns per surge. A pulse can produce at most 10 surges.\n\nAstral Empowerment - Each stack gives +1% damage and +1 Endurance. The summon gains one stack per 4 Magic Power of its summoner. Stacks up to 100. Lasts 9999 turns and refreshes when reapplied.",
 	"animation": "arendeth_astral_magic_shatterfrost_surge_fx",
 	"cast_time": 0.0,
 	"cooldown": 0.0,

@@ -1,0 +1,22 @@
+{
+	"animation": "arendeth_astral_magic_stamina_burning_light_trigger_fx",
+	"cast_time": 0.0,
+	"cooldown": 0.0,
+	"cost": {
+		"health": 0,
+		"stamina": 0
+	},
+	"description": "Triggered when damage becomes Burning Light stacks: burns 12 stamina from the target and sets it alight with burning light. Ignores party members.",
+	"duration": 0.0,
+	"effects": {
+		"burn_stamina": 12,
+		"burning_light": 1,
+		"ignore_party": 1
+	},
+	"id": "arendeth_astral_magic_Stamina_Burning_Light_Trigger",
+	"image": 31,
+	"name": "Stamina Burning Light Trigger",
+	"range": 0,
+	"skill": "arendeth_astral_magic",
+	"target": "actor"
+}

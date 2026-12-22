@@ -44,7 +44,7 @@
 								1,
 								1
 							],
-							"chance": 0.45,
+							"chance": 1.0,
 							"entities": [
 								"arendeth_astral_magic_Astral_Adept"
 							]
@@ -59,6 +59,18 @@
 								"arendeth_astral_magic_Wild_Friendly_Astral_Wisp"
 							],
 							"placement": "random_spread"
+						},
+						{
+							"entities": [
+								"925"
+							],
+							"amount": [
+								1,
+								1
+							],
+							"placement": "random_spread",
+							"chance": 1.0,
+							"objective": true
 						}
 					],
 					"z_level": 1

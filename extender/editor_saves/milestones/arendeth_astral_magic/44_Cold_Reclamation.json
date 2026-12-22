@@ -1,0 +1,16 @@
+{
+  "id": "arendeth_astral_magic_cold_reclamation",
+  "name": "Cold Reclamation",
+  "requirements": {
+    "milestones": [],
+    "skill": 44
+  },
+  "rewards": [
+    {
+      "passive": "arendeth_astral_magic_cold_reclamation"
+    }
+  ],
+  "skill_id": "arendeth_astral_magic",
+  "steps": [],
+  "steps_type": 0
+}

@@ -21,7 +21,7 @@
 	"range": 0,
 	"skill": "arendeth_astral_magic",
 	"target": "actor",
-	"description": "Convert ::damage ::damage_type force into stacks. A positive hit calls at least one Shatterfrost Surge, scaling to one per 5 stacks, up to 10 surges.",
+	"description": "Convert ::damage ::damage_type force into stacks. A positive hit calls at least one Shatterfrost Surge, scaling to one per 5 stacks, up to 10 surges.\n\nShatterfrost Surge Cast - One stack casts Shatterfrost Surge immediately. The extender version can trigger it once per 5 converted stacks, up to 10 casts at once. This trigger has no timed stacking bonus.",
 	"animation": "arendeth_astral_magic_rupture_spark_trigger_fx",
 	"effects_keys": {
 		"turn_damage_to_stacks": "arendeth_astral_magic_shatterfrost_surge_cast"

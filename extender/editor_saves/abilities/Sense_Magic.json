@@ -1,0 +1,20 @@
+{
+	"animation": "25",
+	"cast_time": 0.5,
+	"cooldown": 2.0,
+	"cost": {
+		"health": 0,
+		"stamina": 1
+	},
+	"description": "Reveal creatures bearing the magic tag within ::range tiles, including Astral Wisps and elementals.",
+	"duration": 0.0,
+	"id": "arendeth_astral_magic_Sense_Magic",
+	"image": 13,
+	"name": "Sense Magic",
+	"range": 20,
+	"skill": "arendeth_astral_magic",
+	"target": "self",
+	"effects_keys": {
+		"sense": "3"
+	}
+}

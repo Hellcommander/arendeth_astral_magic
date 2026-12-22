@@ -1,0 +1,20 @@
+{
+	"animation": "arendeth_astral_magic_corruption_burst_fx",
+	"cast_time": 0.0,
+	"cooldown": 40.0,
+	"cost": {
+		"health": 0,
+		"stamina": 0
+	},
+	"description": "At five Corruption stacks, the affected creature suffers a burst of corruption.",
+	"duration": 1.0,
+	"effects": {
+		"corrupt": 1
+	},
+	"id": "arendeth_astral_magic_Corruption_Burst",
+	"image": 17,
+	"name": "Corruption Burst",
+	"range": 0,
+	"skill": "arendeth_astral_magic",
+	"target": "self"
+}

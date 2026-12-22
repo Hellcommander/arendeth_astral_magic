@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 6
 	},
-	"description": "Move 0.25 turns faster and attack 0.15 turns faster for ::duration turns. Gain parry chance and emit a Frost Aura that chills nearby foes and leaves wisps as you move. Adds one Astral Fatigue stack.",
+	"description": "Move 0.25 turns faster and attack 0.15 turns faster for ::duration turns. Gain parry chance and emit a Frost Aura that chills nearby foes and leaves wisps as you move. Adds one Astral Fatigue stack.\n\nAstral Fatigue - Each stack gives 0.01 turns longer per attack. Stacks up to 15. Lasts 10 turns and refreshes when reapplied. Reaching 15 stacks triggers Astral Overdrawn.",
 	"duration": 6.0,
 	"effects": {
 		"attack_speed": -0.15,

@@ -1,0 +1,14 @@
+{
+	"spec": 1,
+	"rules": [
+		{
+			"passive": "arendeth_astral_magic_empowered_shatterfrost",
+			"holder_tags": [
+				"Shatterfrost_Spark"
+			],
+			"summons": {
+				"arendeth_astral_magic_Astral_Wisp_Rupture_Spark": 10
+			}
+		}
+	]
+}
